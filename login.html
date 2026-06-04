@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    
+    <!-- SEO Optimization -->
+    <title>AnimeVerse | Join the Fray</title>
+    <meta name="description" content="Access your AnimeVerse account to unlock personalized watchlists, rate seasonal series, and engage with our premium otaku community.">
+    <meta name="keywords" content="anime, login, registration, cyberpunk, obsidian dark theme">
+    <meta name="author" content="AnimeVerse Team">
+    
+    <!-- Tailwind CSS & Fonts -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+    
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-tint": "#ffb5a0",
+                "background": "#131313",
+                "inverse-on-surface": "#313030",
+                "surface-dim": "#131313",
+                "primary": "#ffb5a0",
+                "surface-container": "#201f1f",
+                "on-primary-fixed": "#3b0900",
+                "on-error": "#690005",
+                "on-error-container": "#ffdad6",
+                "primary-fixed": "#ffdbd1",
+                "surface-container-high": "#2a2a2a",
+                "tertiary": "#c8c6c5",
+                "on-secondary-fixed-variant": "#454747",
+                "primary-fixed-dim": "#ffb5a0",
+                "surface-container-highest": "#353534",
+                "on-secondary": "#2f3131",
+                "tertiary-fixed-dim": "#c8c6c5",
+                "on-primary-container": "#541100",
+                "on-secondary-fixed": "#1a1c1c",
+                "surface": "#131313",
+                "secondary": "#c6c6c7",
+                "on-tertiary-fixed-variant": "#474746",
+                "tertiary-fixed": "#e5e2e1",
+                "surface-container-lowest": "#0e0e0e",
+                "error": "#ffb4ab",
+                "outline-variant": "#5d4038",
+                "secondary-fixed": "#e2e2e2",
+                "surface-variant": "#353534",
+                "surface-bright": "#3a3939",
+                "inverse-primary": "#b12d00",
+                "outline": "#ad887e",
+                "tertiary-container": "#929090",
+                "on-primary": "#601400",
+                "primary-container": "#ff5625",
+                "on-surface": "#e5e2e1",
+                "on-tertiary": "#313030",
+                "on-secondary-container": "#b4b5b5",
+                "error-container": "#93000a",
+                "secondary-container": "#454747",
+                "surface-container-low": "#1c1b1b",
+                "on-primary-fixed-variant": "#872000",
+                "on-surface-variant": "#e7bdb2",
+                "inverse-surface": "#e5e2e1",
+                "on-tertiary-container": "#2a2a2a",
+                "on-tertiary-fixed": "#1c1b1b",
+                "secondary-fixed-dim": "#c6c6c7",
+                "on-background": "#e5e2e1"
+            },
+            "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "unit": "8px",
+                "stack-md": "16px",
+                "gutter": "16px",
+                "container-margin-desktop": "64px",
+                "container-margin-mobile": "20px",
+                "stack-sm": "8px",
+                "stack-lg": "32px"
+            },
+            "fontFamily": {
+                "display-lg": ["Sora"],
+                "body-md": ["Inter"],
+                "headline-md": ["Sora"],
+                "headline-sm": ["Sora"],
+                "label-lg": ["Inter"],
+                "label-md": ["Inter"],
+                "headline-lg": ["Sora"],
+                "body-lg": ["Inter"],
+                "body-sm": ["Inter"]
+            },
+            "fontSize": {
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body class="font-body-md text-body-md bg-background min-h-screen flex flex-col relative overflow-x-hidden">
+
+<!-- Decorative Cityscape Background -->
+<div class="fixed inset-0 z-0 opacity-20 pointer-events-none">
+    <img class="w-full h-full object-cover" alt="Neo-Tokyo Background cityscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUVMtoikT3blCPZ3fLKYRbDPHK8KXvnpojeiV5Iq9hHIZcgXY2jjTDZjVS4Jdcu_djDt5cbidi2UdDI_-pwC6-inaFReDmH5HQtNf1fTmpYzHaeURI5QAl-jFA90XZxbfEkczM1z6oIGEh8FKvPxLP6rGpGjeFHPCMa65zq8LSKvZYY9e7DPvtLZXk2KcLqfY0pi3hzfNsTHqK2PV9qdz-xOuL1FKG5KbM3eMbLRZd8FjW2k6RE8au5xsulmy3s_9Y-rFsdNLeuQ">
+</div>
+
+<!-- Header (Matches design.md and Mockup layout) -->
+<header class="bg-transparent backdrop-blur-xl dark:bg-transparent docked full-width top-0 sticky z-50 border-b border-white/10 shadow-2xl transition-all duration-300">
+<nav class="flex justify-between items-center w-full px-container-margin-desktop py-4 max-w-[1920px] mx-auto">
+<div class="flex items-center gap-stack-lg">
+<span class="font-display-lg text-headline-md font-extrabold tracking-tighter text-primary uppercase cursor-pointer" onclick="window.location.href='index.html';">AnimeVerse</span>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="index.html">Trending</a>
+<a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="genres.html">Genres</a>
+<a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="tracker.html">Episode Tracker</a>
+<a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="index.html">Movies</a>
+<a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="index.html">Community</a>
+</div>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="material-symbols-outlined text-primary hover:scale-105 transition-all duration-200 text-[28px] focus:outline-none flex items-center justify-center" aria-label="Profile" onclick="window.location.href='login.html?tab=signup'">account_circle</button>
+<button class="bg-primary-container text-on-primary-fixed-variant font-label-lg px-stack-lg py-2 rounded-full hover:scale-105 active:scale-95 transition-all duration-300 shadow-[0_0_15px_rgba(255,86,37,0.3)]" onclick="window.location.href='login.html?tab=login'">Login</button>
+</div>
+</nav>
+</header>
+
+<!-- Main Container -->
+<main class="flex-grow relative z-10 flex items-center justify-center py-stack-lg px-container-margin-mobile md:px-0">
+    <div class="w-full max-w-2xl relative my-auto">
+        
+        <!-- Elegant Glass Card Panel -->
+        <div class="glass-panel auth-card-glow rounded-DEFAULT overflow-hidden flex flex-col relative">
+            
+            <!-- Return Back Button -->
+            <button class="absolute top-4 right-4 z-50 bg-black/60 hover:bg-primary-container text-white p-2 rounded-full backdrop-blur-md shadow-lg transition-all duration-300 flex items-center justify-center hover:scale-105" title="Go back to Homepage" onclick="window.location.href='index.html';">
+                <span class="material-symbols-outlined text-[20px]">close</span>
+            </button>
+
+            <!-- Tab Switching Header -->
+            <div class="flex border-b border-white/10">
+                <button class="flex-1 py-stack-md font-headline-sm text-headline-sm tab-active transition-all duration-300 focus:outline-none" id="login-tab">Login</button>
+                <button class="flex-1 py-stack-md font-headline-sm text-headline-sm text-on-surface-variant hover:text-on-surface transition-all duration-300 focus:outline-none" id="signup-tab">Sign Up</button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="p-stack-lg md:p-[48px]">
+                
+                <!-- Login Form -->
+                <form class="space-y-stack-lg transition-all duration-500" id="login-form">
+                    <div class="space-y-2">
+                        <label class="font-label-lg text-on-surface block">Email Address</label>
+                        <div class="relative">
+                            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">alternate_email</span>
+                            <input id="loginEmail" class="w-full bg-surface-container-high border-2 border-transparent focus:border-primary focus:ring-0 rounded-DEFAULT py-3 pl-12 pr-4 text-body-md text-on-surface input-glow transition-all" placeholder="you@example.com" type="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center">
+                            <label class="font-label-lg text-on-surface block">Password</label>
+                            <a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" href="#">Forgot Password?</a>
+                        </div>
+                        <div class="relative">
+                            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">lock</span>
+                            <input id="loginPassword" class="w-full bg-surface-container-high border-2 border-transparent focus:border-primary focus:ring-0 rounded-DEFAULT py-3 pl-12 pr-12 text-body-md text-on-surface input-glow transition-all password-field" placeholder="••••••••" type="password" required>
+                            <button class="absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-primary transition-colors toggle-password-visibility" type="button" aria-label="Toggle Password Visibility">
+                                <span class="material-symbols-outlined">visibility</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-primary-container text-on-primary-fixed-variant font-label-lg py-4 rounded-full shadow-[0_0_20px_rgba(255,86,37,0.4)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2 group mt-6" type="submit">
+                        Login
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">login</span>
+                    </button>
+                    
+                    <div class="flex items-center gap-4 py-4">
+                        <div class="flex-grow h-[1px] bg-white/10"></div>
+                        <span class="font-label-md text-label-md text-on-surface-variant tracking-wider">OR JOIN THE FRAY WITH</span>
+                        <div class="flex-grow h-[1px] bg-white/10"></div>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <button class="social-btn p-3 rounded-full flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-[0.98] transition-all" type="button">
+                            <span class="font-headline-sm text-primary tracking-tighter uppercase mr-1">GOOGLE</span>
+                            <span class="font-label-lg text-on-surface">Google</span>
+                        </button>
+                        <button class="social-btn p-3 rounded-full flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-[0.98] transition-all" type="button">
+                            <span class="material-symbols-outlined text-[20px] text-primary">chat</span>
+                            <span class="font-label-lg text-on-surface">Discord</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Create Account Form -->
+                <form class="hidden space-y-stack-lg transition-all duration-500" id="signup-form">
+                    <div class="space-y-2">
+                        <label class="font-label-lg text-on-surface block">Nickname</label>
+                        <div class="relative">
+                            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">face</span>
+                            <input id="signupName" class="w-full bg-surface-container-high border-2 border-transparent focus:border-primary focus:ring-0 rounded-DEFAULT py-3 pl-12 pr-4 text-body-md text-on-surface input-glow transition-all" placeholder="Enter your hero name" type="text" required>
+                        </div>
+                        <p class="text-on-surface-variant font-label-md ml-1 italic opacity-70">Hint: Use a cool alias, not your real name</p>
+                    </div>
+                    
+                    <div class="space-y-2">
+                        <label class="font-label-lg text-on-surface block">Email Address</label>
+                        <div class="relative">
+                            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">alternate_email</span>
+                            <input id="signupEmail" class="w-full bg-surface-container-high border-2 border-transparent focus:border-primary focus:ring-0 rounded-DEFAULT py-3 pl-12 pr-4 text-body-md text-on-surface input-glow transition-all" placeholder="you@example.com" type="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="space-y-2">
+                            <label class="font-label-lg text-on-surface block">Password</label>
+                            <div class="relative">
+                                <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">lock</span>
+                                <input id="signupPassword" class="w-full bg-surface-container-high border-2 border-transparent focus:border-primary focus:ring-0 rounded-DEFAULT py-3 pl-12 pr-12 text-body-md text-on-surface input-glow transition-all password-field" placeholder="••••••••" type="password" required>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-label-lg text-on-surface block">Confirm Password</label>
+                            <div class="relative">
+                                <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">verified_user</span>
+                                <input id="signupConfirmPassword" class="w-full bg-surface-container-high border-2 border-transparent focus:border-primary focus:ring-0 rounded-DEFAULT py-3 pl-12 pr-12 text-body-md text-on-surface input-glow transition-all password-field" placeholder="••••••••" type="password" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-3 py-2">
+                        <input class="mt-1 rounded bg-surface-container-high border-white/20 text-primary-container focus:ring-primary" id="terms" type="checkbox" required>
+                        <label class="font-body-sm text-body-sm text-on-surface-variant" for="terms">I agree to the <a class="text-primary hover:underline" href="#">Guild Code of Conduct</a> and privacy policies.</label>
+                    </div>
+                    
+                    <button class="w-full bg-primary-container text-on-primary-fixed-variant font-label-lg py-4 rounded-full shadow-[0_0_20px_rgba(255,86,37,0.4)] hover:scale-[1.02] active:scale-95 transition-all duration-200 uppercase tracking-wider mt-4" type="submit">Sign Up</button>
+                </form>
+                
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-background dark:bg-surface-container-lowest w-full py-stack-lg border-t border-surface-variant relative z-10">
+    <div class="flex flex-col md:flex-row justify-between items-center px-container-margin-desktop gap-stack-md max-w-[1920px] mx-auto">
+        <div class="flex flex-col items-center md:items-start gap-2">
+            <span class="text-headline-sm font-display-lg font-black text-on-surface uppercase tracking-tight cursor-pointer" onclick="window.location.href='index.html';">AnimeVerse</span>
+            <p class="font-body-sm text-body-sm text-on-surface-variant opacity-80">© 2024 AnimeVerse. All rights reserved. Powered by Obsidian Engine.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-gutter">
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">DMCA</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Contact Support</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Discord Community</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const loginForm = document.getElementById('login-form');
+    const signupForm = document.getElementById('signup-form');
+    const loginTab = document.getElementById('login-tab');
+    const signupTab = document.getElementById('signup-tab');
+
+    function switchAuthTab(tab) {
+        if (!loginForm || !signupForm || !loginTab || !signupTab) return;
+
+        if (tab === 'login') {
+            loginForm.classList.remove('hidden');
+            signupForm.classList.add('hidden');
+            loginTab.classList.add('tab-active');
+            loginTab.classList.remove('text-on-surface-variant');
+            signupTab.classList.remove('tab-active');
+            signupTab.classList.add('text-on-surface-variant');
+        } else {
+            loginForm.classList.add('hidden');
+            signupForm.classList.remove('hidden');
+            signupTab.classList.add('tab-active');
+            signupTab.classList.remove('text-on-surface-variant');
+            loginTab.classList.remove('tab-active');
+            loginTab.classList.add('text-on-surface-variant');
+        }
+    }
+
+    // Expose globally
+    window.switchTab = switchAuthTab;
+
+    // Attach Tab listeners
+    if (loginTab) loginTab.addEventListener('click', () => switchAuthTab('login'));
+    if (signupTab) signupTab.addEventListener('click', () => switchAuthTab('signup'));
+
+    // Handle initial state from URL query parameter (?tab=signup)
+    document.addEventListener("DOMContentLoaded", () => {
+        const urlParams = new URLSearchParams(window.location.search);
+        const tabParam = urlParams.get('tab');
+        if (tabParam === 'signup') {
+            switchAuthTab('signup');
+        } else {
+            switchAuthTab('login');
+        }
+    });
+
+    // Password visibility toggle helper
+    const togglePasswordButtons = document.querySelectorAll(".toggle-password-visibility");
+    togglePasswordButtons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const passwordField = btn.closest(".relative").querySelector(".password-field");
+            if (passwordField) {
+                const isPassword = passwordField.type === "password";
+                passwordField.type = isPassword ? "text" : "password";
+                const icon = btn.querySelector("span");
+                if (icon) {
+                    icon.textContent = isPassword ? "visibility_off" : "visibility";
+                }
+            }
+        });
+    });
+
+    // Toast Notification System
+    function showToast(title, message, iconName = 'check_circle', isError = false) {
+        const toast = document.getElementById("toast");
+        const toastTitle = document.getElementById("toastTitle");
+        const toastMsg = document.getElementById("toastMessage");
+        const toastIcon = document.getElementById("toastIcon");
+
+        toastTitle.textContent = title;
+        toastMsg.textContent = message;
+        toastIcon.textContent = iconName;
+
+        if (isError) {
+            toast.classList.add("border-error/30");
+            toastIcon.classList.add("text-error");
+            toastIcon.classList.remove("text-primary");
+        } else {
+            toast.classList.remove("border-error/30");
+            toastIcon.classList.remove("text-error");
+            toastIcon.classList.add("text-primary");
+        }
+
+        toast.classList.remove("translate-y-24", "opacity-0");
+        
+        setTimeout(() => {
+            toast.classList.add("translate-y-24", "opacity-0");
+        }, 3500);
+    }
+
+    // Seed default users in localStorage if not present
+    const defaultUsers = [
+        {
+            user_id: "user_1001",
+            name: "ZenithHunter",
+            email: "guest@animeverse.com",
+            password: "password"
+        }
+    ];
+    if (!localStorage.getItem("animeverse_users")) {
+        localStorage.setItem("animeverse_users", JSON.stringify(defaultUsers));
+    }
+
+    // Real-Time Mock Authentication
+    const authForms = document.querySelectorAll('form');
+    authForms.forEach(form => {
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `
+                <span class="material-symbols-outlined animate-spin text-[20px]">sync</span>
+                Connecting to Guild...
+            `;
+            
+            // Introduce premium simulated database latency
+            await new Promise(resolve => setTimeout(resolve, 800));
+            
+            try {
+                const users = JSON.parse(localStorage.getItem("animeverse_users")) || defaultUsers;
+                
+                if (form.id === 'login-form') {
+                    const email = document.getElementById('loginEmail').value.trim();
+                    const password = document.getElementById('loginPassword').value;
+                    
+                    const user = users.find(u => u.email.toLowerCase() === email.toLowerCase() && u.password === password);
+                    
+                    if (user) {
+                        submitBtn.innerHTML = `
+                            <span class="material-symbols-outlined text-[20px]">check_circle</span>
+                            Access Granted!
+                        `;
+                        submitBtn.classList.remove('bg-primary-container');
+                        submitBtn.classList.add('bg-green-600', 'text-white');
+                        
+                        // Save login state and user payload
+                        localStorage.setItem("animeverse_logged_in", "true");
+                        localStorage.setItem("animeverse_user_id", user.user_id);
+                        localStorage.setItem("animeverse_user_name", user.name);
+                        localStorage.setItem("animeverse_user_email", user.email);
+                        
+                        showToast("Access Granted", "Welcome back, " + user.name + "!");
+                        
+                        setTimeout(() => {
+                            window.location.href = "index.html?login=success";
+                        }, 1200);
+                    } else {
+                        throw new Error("Invalid credentials. Try guest@animeverse.com / password");
+                    }
+                } else if (form.id === 'signup-form') {
+                    const name = document.getElementById('signupName').value.trim();
+                    const email = document.getElementById('signupEmail').value.trim();
+                    const password = document.getElementById('signupPassword').value;
+                    const confirmPassword = document.getElementById('signupConfirmPassword').value;
+                    
+                    if (password !== confirmPassword) {
+                        throw new Error("Passwords do not match!");
+                    }
+                    
+                    if (users.some(u => u.email.toLowerCase() === email.toLowerCase())) {
+                        throw new Error("Email address is already taken!");
+                    }
+                    
+                    const newUser = {
+                        user_id: "user_" + Date.now(),
+                        name: name,
+                        email: email,
+                        password: password
+                    };
+                    
+                    users.push(newUser);
+                    localStorage.setItem("animeverse_users", JSON.stringify(users));
+                    
+                    submitBtn.innerHTML = `
+                        <span class="material-symbols-outlined text-[20px]">check_circle</span>
+                        Registered!
+                    `;
+                    submitBtn.classList.remove('bg-primary-container');
+                    submitBtn.classList.add('bg-green-600', 'text-white');
+                    
+                    // Auto-login registered user
+                    localStorage.setItem("animeverse_logged_in", "true");
+                    localStorage.setItem("animeverse_user_id", newUser.user_id);
+                    localStorage.setItem("animeverse_user_name", newUser.name);
+                    localStorage.setItem("animeverse_user_email", newUser.email);
+                    
+                    showToast("Account Created", "Welcome to the guild, " + newUser.name + "!");
+                    
+                    setTimeout(() => {
+                        window.location.href = "index.html?login=success";
+                    }, 1200);
+                }
+            } catch (err) {
+                console.error(err);
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+                showToast("Auth Failed", err.message, "error", true);
+            }
+        });
+    });
+</script>
+
+<!-- Dynamic Premium Toast Notification Panel -->
+<div id="toast" class="fixed bottom-8 right-8 z-[9999] bg-surface-container border border-primary/30 p-4 rounded-xl shadow-2xl translate-y-24 opacity-0 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] flex items-center gap-3 max-w-sm pointer-events-none">
+    <span class="material-symbols-outlined text-primary text-[24px]" id="toastIcon">check_circle</span>
+    <div>
+        <h4 class="font-headline-sm text-body-sm text-on-background font-bold" id="toastTitle">Success</h4>
+        <p class="text-label-md text-on-surface-variant mt-0.5" id="toastMessage">Changes saved securely.</p>
+    </div>
+</div>
+
+</body>
+</html>

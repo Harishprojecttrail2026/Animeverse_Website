@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    
+    <!-- SEO Optimization -->
+    <title>AnimeVerse | Explore Genres</title>
+    <meta name="description" content="Discover, filter, and track premium seasonal highlights and classics by genre. Embark on your next action, fantasy, drama, or adventure series inside our gorgeous neon-noir interface."/>
+    <meta name="keywords" content="anime, genres, action, adventure, fantasy, drama, watchlist, cyberpunk, obsidian dark theme"/>
+    <meta name="author" content="AnimeVerse Team"/>
+    
+    <!-- OpenGraph / Social Meta Tags -->
+    <meta property="og:title" content="AnimeVerse — Explore Genres"/>
+    <meta property="og:description" content="Embark on your next journey. Browse premium genres in our immersive cyberpunk noir interface."/>
+    <meta property="og:type" content="website"/>
+
+    <!-- Tailwind CSS & Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#1a1c1c",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-fixed-variant": "#454747",
+                        "tertiary": "#c8c6c5",
+                        "surface-container-highest": "#353534",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface-container": "#201f1f",
+                        "on-primary": "#601400",
+                        "on-error-container": "#ffdad6",
+                        "inverse-on-surface": "#313030",
+                        "secondary-fixed": "#e2e2e2",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "secondary-container": "#454747",
+                        "primary-fixed-dim": "#ffb5a0",
+                        "on-secondary-container": "#b4b5b5",
+                        "on-primary-fixed-variant": "#872000",
+                        "on-primary-container": "#541100",
+                        "surface": "#131313",
+                        "on-error": "#690005",
+                        "surface-tint": "#ffb5a0",
+                        "primary-container": "#ff5625",
+                        "on-surface-variant": "#e7bdb2",
+                        "tertiary-fixed": "#e5e2e1",
+                        "inverse-surface": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "surface-dim": "#131313",
+                        "inverse-primary": "#b12d00",
+                        "surface-variant": "#353534",
+                        "primary-fixed": "#ffdbd1",
+                        "on-surface": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        "tertiary-container": "#929090",
+                        "secondary": "#c6c6c7",
+                        "on-tertiary-container": "#2a2a2a",
+                        "error": "#ffb4ab",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary": "#2f3131",
+                        "on-primary-fixed": "#3b0900",
+                        "primary": "#ffb5a0",
+                        "outline-variant": "#5d4038",
+                        "background": "#131313",
+                        "on-background": "#e5e2e1",
+                        "on-tertiary": "#313030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "container-margin-desktop": "64px",
+                        "container-margin-mobile": "20px",
+                        "stack-md": "16px",
+                        "unit": "8px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Sora"],
+                        "headline-sm": ["Sora"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Sora"],
+                        "display-lg": ["Sora"],
+                        "label-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #e5e2e1;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .genre-hover-glow:hover {
+            box-shadow: 0 0 40px -10px rgba(255, 86, 37, 0.35);
+            border-color: rgba(255, 86, 37, 0.5);
+        }
+        .bg-obsidian { background-color: #0a0a0a; }
+    </style>
+    <!-- Aligns strictly with c:/AnimeVerse/style.css to pull radial pulse neon glow backgrounds and scrollbar rules -->
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body class="font-body-md text-on-background selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col relative overflow-x-hidden">
+
+<!-- TopNavBar -->
+<nav class="bg-transparent backdrop-blur-xl dark:bg-transparent docked full-width top-0 sticky z-50 border-b border-white/10 shadow-2xl transition-all duration-300">
+    <div class="flex justify-between items-center w-full px-container-margin-desktop py-4 max-w-[1920px] mx-auto relative z-10">
+        <div class="font-display-lg text-headline-md font-extrabold tracking-tighter text-primary-container uppercase cursor-pointer hover:scale-[1.02] active:scale-95 transition-transform" onclick="window.location.href='index.html';">
+            AnimeVerse
+        </div>
+        <div class="hidden md:flex items-center gap-stack-lg">
+            <a class="font-headline-sm text-on-surface hover:text-primary transition-all duration-300 hover:scale-105" href="index.html">Trending</a>
+            <a class="font-headline-sm text-primary font-bold border-b-2 border-primary-container pb-1 hover:scale-105 transition-all duration-200" href="genres.html">Genres</a>
+            <a class="font-headline-sm text-on-surface hover:text-primary transition-all duration-300 hover:scale-105" href="tracker.html">Episode Tracker</a>
+            <a class="font-headline-sm text-on-surface hover:text-primary transition-all duration-300 hover:scale-105" href="index.html">Movies</a>
+            <a class="font-headline-sm text-on-surface hover:text-primary transition-all duration-300 hover:scale-105" href="index.html">Community</a>
+        </div>
+        <div class="flex items-center gap-stack-md">
+            <button id="navProfileBtn" class="material-symbols-outlined text-primary scale-95 hover:scale-105 active:scale-90 transition-all p-2 text-[28px] focus:outline-none flex items-center justify-center" aria-label="Profile">account_circle</button>
+            <button id="navLoginBtn" class="bg-primary-container text-on-primary-fixed-variant px-6 py-2 rounded-full font-label-lg hover:scale-105 active:scale-95 transition-all duration-300 shadow-[0_0_15px_rgba(255,86,37,0.3)]">
+                Login
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Genres Content Section -->
+<main class="flex-grow flex flex-col items-center justify-center py-20 px-container-margin-mobile md:px-container-margin-desktop relative z-10">
+    <div class="w-full max-w-4xl space-y-4">
+        
+        <!-- Genre: Action -->
+        <a class="group relative block w-full overflow-hidden rounded-lg border border-white/5 bg-surface-container-low p-10 transition-all duration-500 genre-hover-glow hover:-translate-y-1" href="action.html">
+            <div class="absolute inset-0 opacity-20 group-hover:opacity-40 transition-opacity duration-700 bg-cover bg-center" data-alt="Intense close-up of a futuristic warrior in a cinematic action pose, glowing orange energy blades reflecting off obsidian armor in a rainy cityscape. The lighting is dramatic and high-contrast, featuring deep shadows and vibrant fiery orange highlights. The overall aesthetic is gritty, high-octane shonen anime style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJfrfR_lUtAEf-5gpOUGBjysaktY4YKpRLrQv30KqCsUK9Sl5j5YQJ2it6ulNIJojA1Vych7cXsBGjmEChS8u2gW0DqbEzog8lc6nrFW3OJo4t29PnBKNtWMBhUb7Xs6yVhpnfYM0Fc3kt6gao9YxOES3EYJF-0KVYZUPrQN4DlrM7NkvypIPuAGGwjkXdjasc3wOBjaLfp9dJG4WBGy7SqERCtSauxrrOYz-ll-TPiKBzpNHZ5g8uh38zcI52NJhrGVlzpcQPAw')"></div>
+            <div class="relative z-10 flex items-center justify-between">
+                <h2 class="font-display-lg text-display-lg text-white group-hover:text-primary-container transition-colors duration-300">Action</h2>
+                <span class="material-symbols-outlined text-white/20 text-4xl group-hover:text-primary-container transition-colors duration-300 group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+            </div>
+        </a>
+        
+        <!-- Genre: Adventure -->
+        <a class="group relative block w-full overflow-hidden rounded-lg border border-white/5 bg-surface-container-low p-10 transition-all duration-500 genre-hover-glow hover:-translate-y-1" href="adventure.html">
+            <div class="absolute inset-0 opacity-20 group-hover:opacity-40 transition-opacity duration-700 bg-cover bg-center" data-alt="An expansive panoramic view of a lush green valley with towering jagged mountains under a golden sunset. A lone silhouette of an explorer stands on a cliff edge looking towards the horizon. The art style is inspired by modern fantasy anime with vibrant, saturated oranges and deep obsidian blues in the shadows. High cinematic detail and atmospheric depth." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfBNK6Kd1F6wvnifQg0JYVbZ4CB5n3FK95-A2FDZNJRCQvMa139Qg0XlBJ9ztCWC4FIGXNNHr9TQKrwQb4TJrkFG64vXn8KIr3iLA2eHhEDTY_nU9KzEIBIKzSFKT4snRKwMLlfpjgyx3okxSuVf5WWgIa6WbRDlTV7WVzqtv8X2XARtKRPfBfLrg_D3ksT36PETEcu4S43Pmu8NE6N3WquFSPxrw3pixuR_U__LdjFirx-hBgkKvWt4SkyOAmFMfB4IPoACxExA')"></div>
+            <div class="relative z-10 flex items-center justify-between">
+                <h2 class="font-display-lg text-display-lg text-white group-hover:text-primary-container transition-colors duration-300">Adventure</h2>
+                <span class="material-symbols-outlined text-white/20 text-4xl group-hover:text-primary-container transition-colors duration-300 group-hover:translate-x-2 transition-transform" data-icon="explore">explore</span>
+            </div>
+        </a>
+        
+        <!-- Genre: Comedy -->
+        <a class="group relative block w-full overflow-hidden rounded-lg border border-white/5 bg-surface-container-low p-10 transition-all duration-500 genre-hover-glow hover:-translate-y-1" href="comedy.html">
+            <div class="absolute inset-0 opacity-20 group-hover:opacity-40 transition-opacity duration-700 bg-cover bg-center" data-alt="Abstract vibrant explosion of confetti and bright neon colors with stylized cartoonish laughter bubbles and stars. The design uses a bold, energetic shojo and slice-of-life palette with bright oranges and soft charcoal backgrounds. The mood is cheerful, chaotic, and high-energy with a modern digital art feel." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCLyTfCyMZ1tMy9X2FXck0HsLRVuBkqSrQPQbsj-ZnAUIMXASoZxqsJPskQbngZsDpVPaWyeE3642mO0-Mg_3IjL5Aqc-zciIt6yg7K_bpd5eHB4vulvhjOC8vY2Q2QA8mOzu1bl1CZjVHe_jnx3DY7Wg_JYyrnXZVgqYU6MGwQjSTwmSjKwA-8rx6hk2nwysKX1DreD8X9RA5u2newhxFa_d8FXF7QdKK3VHeDmQ07yAr8ikJAlEo7N4FTQyVC4RJMBf6J_9FB2A')"></div>
+            <div class="relative z-10 flex items-center justify-between">
+                <h2 class="font-display-lg text-display-lg text-white group-hover:text-primary-container transition-colors duration-300">Comedy</h2>
+                <span class="material-symbols-outlined text-white/20 text-4xl group-hover:text-primary-container transition-colors duration-300 group-hover:translate-x-2 transition-transform" data-icon="mood">mood</span>
+            </div>
+        </a>
+        
+        <!-- Genre: Drama -->
+        <a class="group relative block w-full overflow-hidden rounded-lg border border-white/5 bg-surface-container-low p-10 transition-all duration-500 genre-hover-glow hover:-translate-y-1" href="drama.html">
+            <div class="absolute inset-0 opacity-20 group-hover:opacity-40 transition-opacity duration-700 bg-cover bg-center" data-alt="A moody, atmospheric scene of a city window at night with raindrops reflecting neon signs in blurry bokeh. A single warm light glows in the distance against a cold obsidian sky. The art style is cinematic and melancholic, focusing on high-contrast lighting and deep emotional depth using the brand's orange and black palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCPkWR5XLKaMsMqHB9-FrcoYzr3s8fdLNjqP6z7vQvKBO7znMluI2fQYwo7zdJXlS_TSBkSQEcJApF5_GMCVaJfih1Fy5Gul0gNwAhIoSCCXktc6GOslcw_gG97gmi7GAIH-IqsKFjspOo5eR4NzEEy9XFv-1GhLqmU5v4FR1j9_04_tBYHRwPSSdf9Hggv4nwio-vBFFvfd_tSUMZKC1NuhbduEDZCs57y61OBqyD8YIAUzrkEzkAx5HZE3MRsdndPEVn91nJv0g')"></div>
+            <div class="relative z-10 flex items-center justify-between">
+                <h2 class="font-display-lg text-display-lg text-white group-hover:text-primary-container transition-colors duration-300">Drama</h2>
+                <span class="material-symbols-outlined text-white/20 text-4xl group-hover:text-primary-container transition-colors duration-300 group-hover:translate-x-2 transition-transform" data-icon="theater_comedy">theater_comedy</span>
+            </div>
+        </a>
+        
+        <!-- Genre: Fantasy -->
+        <a class="group relative block w-full overflow-hidden rounded-lg border border-white/5 bg-surface-container-low p-10 transition-all duration-500 genre-hover-glow hover:-translate-y-1" href="fantasy.html">
+            <div class="absolute inset-0 opacity-20 group-hover:opacity-40 transition-opacity duration-700 bg-cover bg-center" data-alt="A mystical floating island with ancient ruins and magical glowing crystals emitting soft orange light. Magical dust and particles drift in the dark purple-black sky. The aesthetic is ethereal and epic, utilizing high-end digital painting techniques with sharp focus and cinematic lighting to highlight the obsidian textures and fiery orange glows." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBK8yGOt2lybFhbrHkPnlHa2-4qH7wne-GMOP9xL81k34wtfQk0CIBV9MBjd4vKaw02GUvzi0A5Yh5GtuQeeWf_hWxXcJOH56QprekmYudWRfY78xj3-6iUBc_b-aOX4LNxkmj_3ZKfbf-LGx3j35s3H7245sybAwIwMWjI0aPnHjkomdplw1gHGgPWNWpWXu_xm-iHmgsZhbxWAWEZlzKUUsbxLZFmFEBGN13XYQ0MRRB2NQa4PB7W6-HcZG2x0M3NB1OoA7U63Q')"></div>
+            <div class="relative z-10 flex items-center justify-between">
+                <h2 class="font-display-lg text-display-lg text-white group-hover:text-primary-container transition-colors duration-300">Fantasy</h2>
+                <span class="material-symbols-outlined text-white/20 text-4xl group-hover:text-primary-container transition-colors duration-300 group-hover:translate-x-2 transition-transform" data-icon="auto_fix_high">auto_fix_high</span>
+            </div>
+        </a>
+        
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-background dark:bg-surface-container-lowest w-full py-stack-lg border-t border-surface-variant relative z-10">
+    <div class="flex flex-col md:flex-row justify-between items-center px-container-margin-desktop gap-stack-md max-w-[1920px] mx-auto">
+        <div class="text-headline-sm font-display-lg font-black text-on-surface uppercase tracking-tight cursor-pointer hover:text-primary transition-colors" onclick="window.location.href='index.html';">
+            AnimeVerse
+        </div>
+        <div class="flex flex-wrap justify-center gap-stack-md">
+            <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all underline decoration-primary-container" href="#">Privacy Policy</a>
+            <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all underline decoration-primary-container" href="#">Terms of Service</a>
+            <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all underline decoration-primary-container" href="#">DMCA</a>
+            <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all underline decoration-primary-container" href="#">Contact Support</a>
+            <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all underline decoration-primary-container" href="#">Discord Community</a>
+        </div>
+        <div class="font-body-sm text-body-sm text-on-surface-variant opacity-80">
+            © 2024 AnimeVerse. All rights reserved. Powered by Obsidian Engine.
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Navigation functionality and login state integration
+    document.addEventListener("DOMContentLoaded", () => {
+        const isLoggedIn = localStorage.getItem("animeverse_logged_in") === "true";
+        const navLoginBtn = document.getElementById("navLoginBtn");
+        const navProfileBtn = document.getElementById("navProfileBtn");
+
+        if (isLoggedIn) {
+            // Update Login Button to Member
+            if (navLoginBtn) {
+                navLoginBtn.innerHTML = `
+                    <span class="material-symbols-outlined text-[16px] animate-[pulseGlow_1s_infinite_alternate] mr-1" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+                    Member
+                `;
+                navLoginBtn.classList.remove('bg-primary-container', 'text-on-primary-fixed-variant');
+                navLoginBtn.classList.add('bg-green-600/90', 'text-white', 'shadow-[0_0_15px_rgba(22,163,74,0.4)]');
+                navLoginBtn.onclick = () => {
+                    window.location.href = "profile.html";
+                };
+            }
+            if (navProfileBtn) {
+                navProfileBtn.onclick = () => {
+                    window.location.href = "profile.html";
+                };
+            }
+        } else {
+            if (navLoginBtn) {
+                navLoginBtn.onclick = () => {
+                    window.location.href = "login.html?tab=login";
+                };
+            }
+            if (navProfileBtn) {
+                navProfileBtn.onclick = () => {
+                    window.location.href = "login.html?tab=signup";
+                };
+            }
+        }
+    });
+
+    // Micro-interaction for hover movement and parallax artwork scaling
+    document.querySelectorAll('a.group').forEach(item => {
+        item.addEventListener('mousemove', (e) => {
+            const rect = item.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            
+            const moveX = (x - centerX) / 25;
+            const moveY = (y - centerY) / 10;
+            
+            item.querySelector('div.absolute').style.transform = `scale(1.1) translate(${moveX}px, ${moveY}px)`;
+        });
+        
+        item.addEventListener('mouseleave', () => {
+            item.querySelector('div.absolute').style.transform = `scale(1) translate(0px, 0px)`;
+        });
+    });
+
+    // Navigation scroll effects
+    window.addEventListener("scroll", () => {
+        const nav = document.querySelector("nav");
+        if (window.scrollY > 20) {
+            nav.classList.add("bg-surface-container-lowest/80", "shadow-2xl");
+        } else {
+            nav.classList.remove("bg-surface-container-lowest/80", "shadow-2xl");
+        }
+    });
+</script>
+</body>
+</html>

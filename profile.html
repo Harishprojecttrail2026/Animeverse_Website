@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    
+    <!-- SEO Optimization -->
+    <title>AnimeVerse | Profile Settings</title>
+    <meta name="description" content="Manage your AnimeVerse profile settings, identity, and security preferences in our premium neon-noir interface."/>
+    <meta name="keywords" content="anime, profile, settings, user preferences, security, cybersecurity, obsidian dark theme"/>
+    <meta name="author" content="AnimeVerse Team"/>
+    
+    <!-- Tailwind CSS & Fonts -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-tint": "#ffb5a0",
+                "background": "#131313",
+                "inverse-on-surface": "#313030",
+                "surface-dim": "#131313",
+                "primary": "#ffb5a0",
+                "surface-container": "#201f1f",
+                "on-primary-fixed": "#3b0900",
+                "on-error": "#690005",
+                "on-error-container": "#ffdad6",
+                "primary-fixed": "#ffdbd1",
+                "surface-container-high": "#2a2a2a",
+                "tertiary": "#c8c6c5",
+                "on-secondary-fixed-variant": "#454747",
+                "primary-fixed-dim": "#ffb5a0",
+                "surface-container-highest": "#353534",
+                "on-secondary": "#2f3131",
+                "tertiary-fixed-dim": "#c8c6c5",
+                "on-primary-container": "#541100",
+                "on-secondary-fixed": "#1a1c1c",
+                "surface": "#131313",
+                "secondary": "#c6c6c7",
+                "on-tertiary-fixed-variant": "#474746",
+                "tertiary-fixed": "#e5e2e1",
+                "surface-container-lowest": "#0e0e0e",
+                "error": "#ffb4ab",
+                "outline-variant": "#5d4038",
+                "secondary-fixed": "#e2e2e2",
+                "surface-variant": "#353534",
+                "surface-bright": "#3a3939",
+                "inverse-primary": "#b12d00",
+                "outline": "#ad887e",
+                "tertiary-container": "#929090",
+                "on-primary": "#601400",
+                "primary-container": "#ff5625",
+                "on-surface": "#e5e2e1",
+                "on-tertiary": "#313030",
+                "on-secondary-container": "#b4b5b5",
+                "error-container": "#93000a",
+                "secondary-container": "#454747",
+                "surface-container-low": "#1c1b1b",
+                "on-primary-fixed-variant": "#872000",
+                "on-surface-variant": "#e7bdb2",
+                "inverse-surface": "#e5e2e1",
+                "on-tertiary-container": "#2a2a2a",
+                "on-tertiary-fixed": "#1c1b1b",
+                "secondary-fixed-dim": "#c6c6c7",
+                "on-background": "#e5e2e1"
+            },
+            "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "unit": "8px",
+                "stack-md": "16px",
+                "gutter": "16px",
+                "container-margin-desktop": "64px",
+                "container-margin-mobile": "20px",
+                "stack-sm": "8px",
+                "stack-lg": "32px"
+            },
+            "fontFamily": {
+                "display-lg": ["Sora"],
+                "body-md": ["Inter"],
+                "headline-md": ["Sora"],
+                "headline-sm": ["Sora"],
+                "label-lg": ["Inter"],
+                "label-md": ["Inter"],
+                "headline-lg": ["Sora"],
+                "body-lg": ["Inter"],
+                "body-sm": ["Inter"]
+            },
+            "fontSize": {
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body class="font-body-md bg-surface-container-lowest min-h-screen flex flex-col relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+
+<!-- Atmosphere Glow Background -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-full pointer-events-none opacity-20 overflow-hidden z-0">
+    <div class="absolute -top-20 left-1/4 w-[500px] h-[500px] bg-primary-container rounded-full blur-[140px]"></div>
+    <div class="absolute top-1/3 right-1/4 w-[400px] h-[400px] bg-primary-container rounded-full blur-[120px]"></div>
+</div>
+
+<!-- TopNavBar (Matches index.html 1:1 for layout and brand consistency) -->
+<header class="bg-transparent backdrop-blur-xl dark:bg-transparent docked full-width top-0 sticky z-50 border-b border-white/10 shadow-2xl transition-all duration-300">
+    <nav class="flex justify-between items-center w-full px-container-margin-desktop py-4 max-w-[1920px] mx-auto relative z-10">
+        <div class="flex items-center gap-stack-lg">
+            <span class="font-display-lg text-headline-md font-extrabold tracking-tighter text-primary uppercase cursor-pointer" onclick="window.location.href='index.html';">AnimeVerse</span>
+            <div class="hidden md:flex items-center gap-gutter">
+                <a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="index.html">Trending</a>
+                <a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="genres.html">Genres</a>
+                <a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="tracker.html">Episode Tracker</a>
+                <a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="index.html">Movies</a>
+                <a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="index.html">Community</a>
+            </div>
+        </div>
+        <div class="flex items-center gap-stack-md">
+            <button id="navProfileBtn" class="material-symbols-outlined text-primary hover:scale-105 transition-all duration-200 text-[28px] focus:outline-none flex items-center justify-center" aria-label="Profile" onclick="window.location.reload();">account_circle</button>
+        </div>
+    </nav>
+</header>
+
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center py-stack-lg px-container-margin-mobile md:px-container-margin-desktop relative z-10">
+    <div class="w-full max-w-3xl z-10 mt-4">
+        
+        <!-- Header Section -->
+        <header class="mb-stack-lg">
+            <h1 class="font-display-lg text-headline-lg text-on-surface mb-2 tracking-tight">Account Settings</h1>
+            <p class="font-body-md text-secondary">Manage your profile identity and security preferences.</p>
+        </header>
+
+        <!-- Form Containers (Bento Style Cards with Premium Border Glow) -->
+        <div class="flex flex-col gap-stack-lg">
+            
+            <!-- Profile Identity Section -->
+            <section class="glass-panel auth-card-glow p-8 rounded-xl transition-all duration-500 ease-out hover:shadow-[0_0_35px_rgba(255,86,37,0.18)]" id="profile-identity-section">
+                <h2 class="font-headline-sm text-primary mb-6 flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 0;">person</span>
+                    Profile Identity
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Nickname Field (Read-only, Locked state per Mockup) -->
+                    <div class="flex flex-col gap-2">
+                        <label class="font-label-lg text-on-surface-variant block uppercase tracking-wide text-[12px]">Nickname</label>
+                        <div class="relative">
+                            <input class="w-full bg-[#1c1b1b] border border-transparent rounded-lg py-3 px-4 text-on-surface/50 cursor-not-allowed select-none focus:outline-none font-body-md" readonly type="text" value="ZenithHunter"/>
+                            <span class="absolute right-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-on-surface-variant opacity-60 cursor-not-allowed" style="font-variation-settings: 'FILL' 0;">lock</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Email Address Field -->
+                    <div class="flex flex-col gap-2">
+                        <label class="font-label-lg text-on-surface-variant block uppercase tracking-wide text-[12px]" for="emailInput">Email Address</label>
+                        <input id="emailInput" class="w-full bg-surface-container-high border border-white/5 focus:border-primary-container focus:ring-0 rounded-lg py-3 px-4 text-on-surface input-glow transition-all font-body-md" placeholder="hunter@obsidian.io" type="email"/>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Security & Access Section -->
+            <section class="glass-panel auth-card-glow p-8 rounded-xl transition-all duration-500 ease-out hover:shadow-[0_0_35px_rgba(255,86,37,0.18)]" id="security-access-section">
+                <h2 class="font-headline-sm text-primary mb-6 flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 0;">security</span>
+                    Security &amp; Access
+                </h2>
+                
+                <form id="securityForm" class="flex flex-col gap-6">
+                    <!-- Current Password Field -->
+                    <div class="flex flex-col gap-2">
+                        <label class="font-label-lg text-on-surface-variant block uppercase tracking-wide text-[12px]" for="currentPassword">Current Password</label>
+                        <div class="relative">
+                            <input id="currentPassword" class="w-full bg-surface-container-high border border-white/5 focus:border-primary-container focus:ring-0 rounded-lg py-3 px-4 text-on-surface input-glow transition-all font-body-md" placeholder="••••••••••••" type="password" required/>
+                        </div>
+                    </div>
+                    
+                    <!-- New Password Fields (Side-by-Side) -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex flex-col gap-2">
+                            <label class="font-label-lg text-on-surface-variant block uppercase tracking-wide text-[12px]" for="newPassword">New Password</label>
+                            <input id="newPassword" class="w-full bg-surface-container-high border border-white/5 focus:border-primary-container focus:ring-0 rounded-lg py-3 px-4 text-on-surface input-glow transition-all font-body-md" placeholder="Min. 8 characters" type="password"/>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="font-label-lg text-on-surface-variant block uppercase tracking-wide text-[12px]" for="confirmPassword">Confirm New Password</label>
+                            <input id="confirmPassword" class="w-full bg-surface-container-high border border-white/5 focus:border-primary-container focus:ring-0 rounded-lg py-3 px-4 text-on-surface input-glow transition-all font-body-md" placeholder="Repeat password" type="password"/>
+                        </div>
+                    </div>
+                    
+                    <!-- Save Changes Button (Vibrant Orange Pill on Right) -->
+                    <div class="mt-2 flex justify-end">
+                        <button type="submit" id="saveBtn" class="bg-primary-container text-on-primary-container font-headline-sm font-bold py-3 px-8 rounded-full shadow-[0_0_20px_rgba(255,86,37,0.3)] hover:scale-105 active:scale-95 hover:shadow-[0_0_30px_rgba(255,86,37,0.5)] transition-all duration-300 flex items-center gap-2">
+                            <span>Save Changes</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Center Logout Button (Red Crimson Pill) -->
+            <div class="mt-4 flex justify-center w-full">
+                <button id="logoutBtn" class="bg-[#93000a] hover:bg-[#b5000f] text-white font-headline-sm font-semibold py-3 px-10 rounded-full hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(147,0,10,0.3)] hover:shadow-[0_0_30px_rgba(181,0,15,0.5)] transition-all duration-300 flex items-center gap-2 group">
+                    <span class="material-symbols-outlined group-hover:rotate-12 transition-transform" style="font-variation-settings: 'FILL' 0;">logout</span>
+                    Logout
+                </button>
+            </div>
+            
+        </div>
+    </div>
+</main>
+
+<!-- Footer (Matches index.html 1:1 for perfect layout and alignment) -->
+<footer class="bg-background dark:bg-surface-container-lowest w-full py-stack-lg border-t border-surface-variant relative z-10 mt-12">
+    <div class="flex flex-col md:flex-row justify-between items-center px-container-margin-desktop gap-stack-md max-w-[1920px] mx-auto">
+        <div class="flex flex-col items-center md:items-start gap-2">
+            <span class="text-headline-sm font-display-lg font-black text-on-surface uppercase tracking-tight cursor-pointer" onclick="window.location.href='index.html';">AnimeVerse</span>
+            <p class="font-body-sm text-body-sm text-on-surface-variant opacity-80">© 2024 AnimeVerse. All rights reserved. Powered by Obsidian Engine.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-gutter">
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">DMCA</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Contact Support</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Discord Community</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Toast Notifications for Simulated Interactions -->
+<div id="toast" class="fixed bottom-8 right-8 z-[9999] bg-surface-container border border-primary/30 p-4 rounded-xl shadow-2xl translate-y-24 opacity-0 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] flex items-center gap-3 max-w-sm pointer-events-none">
+    <span class="material-symbols-outlined text-primary text-[24px]" id="toastIcon">check_circle</span>
+    <div>
+        <h4 class="font-headline-sm text-body-sm text-on-background font-bold" id="toastTitle">Success</h4>
+        <p class="text-label-md text-on-surface-variant mt-0.5" id="toastMessage">Changes saved securely.</p>
+    </div>
+</div>
+
+<script>
+    // Fetch and populate Profile details dynamically from local session
+    document.addEventListener("DOMContentLoaded", () => {
+        const isLoggedIn = localStorage.getItem("animeverse_logged_in") === "true";
+        const userId = localStorage.getItem("animeverse_user_id");
+        const userName = localStorage.getItem("animeverse_user_name") || "ZenithHunter";
+        const userEmail = localStorage.getItem("animeverse_user_email") || "guest@animeverse.com";
+        
+        if (!isLoggedIn || !userId) {
+            window.location.href = "login.html?tab=login";
+            return;
+        }
+        
+        // Populate elements dynamically
+        document.getElementById("emailInput").value = userEmail;
+        
+        // Set the read-only nickname fields
+        const nameInputs = document.querySelectorAll('input[readonly]');
+        nameInputs.forEach(input => {
+            input.value = userName;
+        });
+    });
+
+    // Dynamic Aura-Glow Shadow Effect on Card Focus
+    const inputs = document.querySelectorAll('input:not([readonly])');
+    inputs.forEach(input => {
+        input.addEventListener('focus', () => {
+            const card = input.closest('section');
+            if (card) {
+                card.style.boxShadow = '0 0 45px rgba(255, 86, 37, 0.28), inset 0 0 25px rgba(255, 181, 160, 0.08)';
+                card.style.borderColor = 'rgba(255, 181, 160, 0.35)';
+            }
+        });
+        input.addEventListener('blur', () => {
+            const card = input.closest('section');
+            if (card) {
+                card.style.boxShadow = '';
+                card.style.borderColor = '';
+            }
+        });
+    });
+
+    // Toast Notification System
+    function showToast(title, message, iconName = 'check_circle', isError = false) {
+        const toast = document.getElementById("toast");
+        const toastTitle = document.getElementById("toastTitle");
+        const toastMsg = document.getElementById("toastMessage");
+        const toastIcon = document.getElementById("toastIcon");
+
+        toastTitle.textContent = title;
+        toastMsg.textContent = message;
+        toastIcon.textContent = iconName;
+
+        if (isError) {
+            toast.classList.add("border-error/30");
+            toastIcon.classList.add("text-error");
+            toastIcon.classList.remove("text-primary");
+        } else {
+            toast.classList.remove("border-error/30");
+            toastIcon.classList.remove("text-error");
+            toastIcon.classList.add("text-primary");
+        }
+
+        toast.classList.remove("translate-y-24", "opacity-0");
+        
+        setTimeout(() => {
+            toast.classList.add("translate-y-24", "opacity-0");
+        }, 3500);
+    }
+
+    // Save Changes and Persist to Mock Local Database
+    const securityForm = document.getElementById("securityForm");
+    const saveBtn = document.getElementById("saveBtn");
+    
+    securityForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        
+        const currentEmail = localStorage.getItem("animeverse_user_email");
+        const currentUserId = localStorage.getItem("animeverse_user_id");
+        const newEmailVal = document.getElementById("emailInput").value.trim();
+        const currentPass = document.getElementById("currentPassword").value;
+        const newPass = document.getElementById("newPassword").value;
+        const confirmPass = document.getElementById("confirmPassword").value;
+
+        // Validation checks
+        if (newPass && newPass.length < 8) {
+            showToast("Password Weak", "New password must be at least 8 characters.", "error", true);
+            return;
+        }
+
+        if (newPass !== confirmPass) {
+            showToast("Mismatch", "New password and confirmation do not match.", "error", true);
+            return;
+        }
+
+        // Animate Button to Loading State
+        const originalText = saveBtn.innerHTML;
+        saveBtn.disabled = true;
+        saveBtn.innerHTML = `
+            <span class="material-symbols-outlined animate-spin text-[20px]">sync</span>
+            <span>Saving...</span>
+        `;
+
+        // Introduce simulated latency for premium feel
+        await new Promise(resolve => setTimeout(resolve, 800));
+
+        try {
+            // Find active user in local storage users
+            const users = JSON.parse(localStorage.getItem("animeverse_users")) || [];
+            const userIndex = users.findIndex(u => u.user_id === currentUserId);
+            
+            if (userIndex === -1) {
+                throw new Error("User session not found.");
+            }
+            
+            const user = users[userIndex];
+            
+            // Verify current password
+            if (user.password !== currentPass) {
+                throw new Error("Verification failed: Incorrect current password.");
+            }
+
+            // Update email in local storage database if it changed
+            if (newEmailVal && newEmailVal.toLowerCase() !== user.email.toLowerCase()) {
+                const emailTaken = users.some((u, idx) => idx !== userIndex && u.email.toLowerCase() === newEmailVal.toLowerCase());
+                if (emailTaken) {
+                    throw new Error("This email is already taken by another guild member.");
+                }
+                user.email = newEmailVal;
+                localStorage.setItem("animeverse_user_email", newEmailVal);
+            }
+
+            // Update password if entered
+            if (newPass) {
+                user.password = newPass;
+            }
+
+            // Save updated users list to localStorage
+            users[userIndex] = user;
+            localStorage.setItem("animeverse_users", JSON.stringify(users));
+
+            saveBtn.innerHTML = `
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                <span>Saved!</span>
+            `;
+            saveBtn.classList.remove("bg-primary-container", "text-on-primary-container");
+            saveBtn.classList.add("bg-green-600", "text-white");
+            
+            showToast("Identity Updated", "Your profile details have been saved securely.");
+
+            setTimeout(() => {
+                saveBtn.disabled = false;
+                saveBtn.innerHTML = originalText;
+                saveBtn.classList.add("bg-primary-container", "text-on-primary-container");
+                saveBtn.classList.remove("bg-green-600", "text-white");
+                
+                // Clear password fields
+                document.getElementById("currentPassword").value = "";
+                document.getElementById("newPassword").value = "";
+                document.getElementById("confirmPassword").value = "";
+            }, 1500);
+            
+        } catch (err) {
+            console.error(err);
+            saveBtn.disabled = false;
+            saveBtn.innerHTML = originalText;
+            showToast("Update Failed", err.message, "error", true);
+        }
+    });
+
+    // Logout and Clean Sessions
+    const logoutBtn = document.getElementById("logoutBtn");
+    logoutBtn.addEventListener("click", () => {
+        logoutBtn.disabled = true;
+        logoutBtn.innerHTML = `
+            <span class="material-symbols-outlined animate-spin text-[20px]">sync</span>
+            <span>Signing out...</span>
+        `;
+        
+        setTimeout(() => {
+            // Remove simulated login state
+            localStorage.removeItem("animeverse_logged_in");
+            localStorage.removeItem("animeverse_user_id");
+            localStorage.removeItem("animeverse_user_name");
+            localStorage.removeItem("animeverse_user_email");
+            
+            // Redirect to index page
+            window.location.href = "index.html";
+        }, 1200);
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    
+    <!-- SEO Optimization -->
+    <title>AnimeVerse | Episode Tracker & Filler Guide</title>
+    <meta name="description" content="Manage your anime collection, track your watch progression, and easily skip filler episodes with our interactive, premium Neon-Noir Episode Tracker.">
+    <meta name="keywords" content="anime, filler list, episode tracker, naruto filler, canon, mixed canon, skip filler, animeverse">
+    <meta name="author" content="AnimeVerse Team">
+    
+    <!-- Tailwind CSS & Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-tint": "#ffb5a0",
+                "background": "#131313",
+                "inverse-on-surface": "#313030",
+                "surface-dim": "#131313",
+                "primary": "#ffb5a0",
+                "surface-container": "#201f1f",
+                "on-primary-fixed": "#3b0900",
+                "on-error": "#690005",
+                "on-error-container": "#ffdad6",
+                "primary-fixed": "#ffdbd1",
+                "surface-container-high": "#2a2a2a",
+                "tertiary": "#c8c6c5",
+                "on-secondary-fixed-variant": "#454747",
+                "primary-fixed-dim": "#ffb5a0",
+                "surface-container-highest": "#353534",
+                "on-secondary": "#2f3131",
+                "tertiary-fixed-dim": "#c8c6c5",
+                "on-primary-container": "#541100",
+                "on-secondary-fixed": "#1a1c1c",
+                "surface": "#131313",
+                "secondary": "#c6c6c7",
+                "on-tertiary-fixed-variant": "#474746",
+                "tertiary-fixed": "#e5e2e1",
+                "surface-container-lowest": "#0e0e0e",
+                "error": "#ffb4ab",
+                "outline-variant": "#5d4038",
+                "secondary-fixed": "#e2e2e2",
+                "surface-variant": "#353534",
+                "surface-bright": "#3a3939",
+                "inverse-primary": "#b12d00",
+                "outline": "#ad887e",
+                "tertiary-container": "#929090",
+                "on-primary": "#601400",
+                "primary-container": "#ff5625",
+                "on-surface": "#e5e2e1",
+                "on-tertiary": "#313030",
+                "on-secondary-container": "#b4b5b5",
+                "error-container": "#93000a",
+                "secondary-container": "#454747",
+                "surface-container-low": "#1c1b1b",
+                "on-primary-fixed-variant": "#872000",
+                "on-surface-variant": "#e7bdb2",
+                "inverse-surface": "#e5e2e1",
+                "on-tertiary-container": "#2a2a2a",
+                "on-tertiary-fixed": "#1c1b1b",
+                "secondary-fixed-dim": "#c6c6c7",
+                "on-background": "#e5e2e1"
+            },
+            "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "unit": "8px",
+                "stack-md": "16px",
+                "gutter": "16px",
+                "container-margin-desktop": "64px",
+                "container-margin-mobile": "20px",
+                "stack-sm": "8px",
+                "stack-lg": "32px"
+            },
+            "fontFamily": {
+                "display-lg": ["Sora"],
+                "body-md": ["Inter"],
+                "headline-md": ["Sora"],
+                "headline-sm": ["Sora"],
+                "label-lg": ["Inter"],
+                "label-md": ["Inter"],
+                "headline-lg": ["Sora"],
+                "body-lg": ["Inter"],
+                "body-sm": ["Inter"]
+            },
+            "fontSize": {
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+    <link href="style.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #e5e2e1;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Premium Glows for Filler Classifications */
+        .glow-canon {
+            border: 1px solid rgba(46, 125, 50, 0.25) !important;
+            box-shadow: 0 0 15px rgba(46, 125, 50, 0.08), inset 0 0 10px rgba(46, 125, 50, 0.03);
+            background: rgba(32, 31, 31, 0.5);
+        }
+        .glow-canon:hover {
+            border-color: rgba(46, 125, 50, 0.6) !important;
+            box-shadow: 0 0 25px rgba(46, 125, 50, 0.2), inset 0 0 15px rgba(46, 125, 50, 0.05);
+        }
+        
+        .glow-mixed {
+            border: 1px solid rgba(230, 81, 0, 0.25) !important;
+            box-shadow: 0 0 15px rgba(230, 81, 0, 0.08), inset 0 0 10px rgba(230, 81, 0, 0.03);
+            background: rgba(32, 31, 31, 0.5);
+        }
+        .glow-mixed:hover {
+            border-color: rgba(230, 81, 0, 0.6) !important;
+            box-shadow: 0 0 25px rgba(230, 81, 0, 0.2), inset 0 0 15px rgba(230, 81, 0, 0.05);
+        }
+        
+        .glow-filler {
+            border: 1px solid rgba(198, 40, 40, 0.25) !important;
+            box-shadow: 0 0 15px rgba(198, 40, 40, 0.08), inset 0 0 10px rgba(198, 40, 40, 0.03);
+            background: rgba(32, 31, 31, 0.5);
+        }
+        .glow-filler:hover {
+            border-color: rgba(198, 40, 40, 0.6) !important;
+            box-shadow: 0 0 25px rgba(198, 40, 40, 0.2), inset 0 0 15px rgba(198, 40, 40, 0.05);
+        }
+
+        /* Active Sidebar Selector Glow */
+        .active-anime-card {
+            border: 2px solid #ff5625 !important;
+            box-shadow: 0 0 25px rgba(255, 86, 37, 0.25);
+            background: rgba(32, 31, 31, 0.8) !important;
+        }
+
+        /* Visual checking of episode */
+        .episode-row {
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .episode-watched {
+            opacity: 0.55;
+            background: rgba(14, 14, 14, 0.4) !important;
+            border-color: rgba(255, 255, 255, 0.03) !important;
+            box-shadow: none !important;
+        }
+        
+        /* Radial Progress Ring transition */
+        .progress-ring__circle {
+            transition: stroke-dashoffset 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+
+        /* Filter Chip Active state */
+        .chip-active {
+            background-color: #ff5625 !important;
+            color: #0e0e0e !important;
+            box-shadow: 0 0 15px rgba(255, 86, 37, 0.4);
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="font-body-md bg-background selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col relative overflow-x-hidden">
+
+<!-- TopNavBar -->
+<header class="bg-transparent backdrop-blur-xl dark:bg-transparent docked full-width top-0 sticky z-50 border-b border-white/10 shadow-2xl transition-all duration-300">
+    <nav class="flex justify-between items-center w-full px-container-margin-desktop py-4 max-w-[1920px] mx-auto relative z-10">
+        <div class="flex items-center gap-stack-lg">
+            <span class="font-display-lg text-headline-md font-extrabold tracking-tighter text-primary uppercase cursor-pointer" onclick="window.location.href='index.html';">AnimeVerse</span>
+            <div class="hidden md:flex items-center gap-gutter">
+                <a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="index.html">Trending</a>
+                <a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="genres.html">Genres</a>
+                <a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="tracker.html">Episode Tracker</a>
+                <a class="text-on-surface hover:text-primary transition-colors duration-300 font-body-sm text-body-sm hover:scale-105 transition-all duration-200" href="index.html">Community</a>
+            </div>
+        </div>
+        <div class="flex items-center gap-stack-md">
+            <button id="navProfileBtn" class="material-symbols-outlined text-primary hover:scale-105 transition-all duration-200 text-[28px] focus:outline-none flex items-center justify-center" aria-label="Profile">account_circle</button>
+            <button id="navLoginBtn" class="bg-primary-container text-on-primary-fixed-variant font-label-lg px-6 py-2 rounded-full hover:scale-105 active:scale-95 transition-all duration-300 shadow-[0_0_15px_rgba(255,86,37,0.3)]">Login</button>
+        </div>
+    </nav>
+</header>
+
+<!-- Main Container -->
+<main class="flex-grow flex flex-col px-container-margin-mobile md:px-container-margin-desktop py-8 max-w-[1900px] mx-auto w-full relative z-10">
+    
+    <!-- Headline Section -->
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8">
+        <div>
+            <div class="flex items-center gap-2 mb-2">
+                <span class="w-8 h-[2px] bg-primary"></span>
+                <span class="font-label-lg text-primary tracking-widest uppercase">Collection Companion</span>
+            </div>
+            <h1 class="font-display-lg text-headline-lg md:text-display-lg text-on-background tracking-tight leading-none">
+                EPISODE &amp; <span class="text-primary-container">FILLER</span> TRACKER
+            </h1>
+            <p class="font-body-md text-on-surface-variant mt-2 max-w-xl">
+                Unleash the optimal watch experience. Check off episodes, review filler structures, and bypass side plots seamlessly.
+            </p>
+        </div>
+        
+        <!-- Bulk Add / Import Shortcut -->
+        <button id="btnOpenImporter" class="bg-primary text-on-primary font-label-lg px-6 py-3.5 rounded-full hover:scale-105 active:scale-95 transition-all duration-300 shadow-[0_0_20px_rgba(255,181,160,0.3)] flex items-center gap-2 font-bold">
+            <span class="material-symbols-outlined text-[20px]">add_circle</span>
+            Add Anime / Import List
+        </button>
+    </div>
+
+    <!-- Dashboard Bento Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+        
+        <!-- LEFT COLUMN: Collection Sidebar Selector -->
+        <div class="lg:col-span-1 flex flex-col gap-6">
+            <div class="glass-panel p-6 rounded-xl border border-white/5 flex flex-col gap-4">
+                <h3 class="font-display-lg text-headline-sm text-on-background flex items-center justify-between border-b border-white/5 pb-3">
+                    <span class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary">video_library</span>
+                        My Collection
+                    </span>
+                    <span id="collectionCount" class="text-label-md text-on-surface-variant bg-surface-container px-2 py-0.5 rounded-full">0</span>
+                </h3>
+                
+                <!-- Anime Cards Container -->
+                <div id="collectionContainer" class="flex flex-col gap-3 max-h-[500px] overflow-y-auto pr-1">
+                    <!-- Loaded dynamically via JS -->
+                </div>
+            </div>
+            
+            <!-- Quick Options / Reset Button -->
+            <div class="glass-panel p-6 rounded-xl border border-white/5 flex flex-col gap-3 text-center">
+                <p class="text-label-md text-on-surface-variant">Want to reset your local database to original demo arcs?</p>
+                <button id="btnResetDatabase" class="border border-white/10 hover:border-error hover:bg-error-container/20 text-on-surface hover:text-error py-2.5 px-4 rounded-full font-label-lg transition-all duration-300 text-body-sm flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-[18px]">restore</span>
+                    Reset Database Demo
+                </button>
+            </div>
+        </div>
+
+        <!-- RIGHT MAIN AREA: Dynamic Active Anime Dashboard -->
+        <div class="lg:col-span-3 flex flex-col gap-6">
+            
+            <!-- Dynamic Stats and Active Details Banner -->
+            <div id="activeAnimeStatsCard" class="glass-panel p-6 sm:p-8 rounded-xl border border-white/5 transition-all duration-500 ease-out hover:shadow-[0_0_35px_rgba(255,86,37,0.1)] relative overflow-hidden flex flex-col md:flex-row gap-8 items-center">
+                <!-- Blurred background visual reflection -->
+                <div class="absolute inset-0 z-0 opacity-10 pointer-events-none">
+                    <img id="statsBannerBg" src="" class="w-full h-full object-cover blur-md">
+                </div>
+
+                <!-- Circular Radial Progress Indicator -->
+                <div class="relative z-10 flex-shrink-0 flex items-center justify-center w-36 h-36">
+                    <svg class="w-full h-full">
+                        <circle class="text-white/5" stroke-width="8" stroke="currentColor" fill="transparent" r="58" cx="72" cy="72"></circle>
+                        <circle class="progress-ring__circle text-primary-container" id="radialProgressCircle" stroke-width="8" stroke-dasharray="364.4" stroke-dashoffset="364.4" stroke-linecap="round" stroke="currentColor" fill="transparent" r="58" cx="72" cy="72"></circle>
+                    </svg>
+                    <div class="absolute flex flex-col items-center justify-center text-center">
+                        <span id="txtRadialPercent" class="font-display-lg text-headline-lg font-black text-white">0%</span>
+                        <span class="text-[10px] uppercase font-bold text-on-surface-variant tracking-wider">Watched</span>
+                    </div>
+                </div>
+
+                <!-- Active Anime Description and Metadata Details -->
+                <div class="relative z-10 flex-grow text-center md:text-left">
+                    <span id="lblActiveGenre" class="bg-primary/20 text-primary border border-primary/30 text-label-md px-3 py-1 rounded-full uppercase tracking-wider mb-2 inline-block">GENRE</span>
+                    <h2 id="lblActiveTitle" class="font-display-lg text-headline-lg sm:text-display-lg text-on-background tracking-tight leading-none mb-3">Anime Title</h2>
+                    
+                    <div class="flex flex-wrap justify-center md:justify-start items-center gap-x-4 gap-y-2 text-body-sm text-on-surface-variant font-semibold">
+                        <span id="txtActiveRating" class="flex items-center gap-1">
+                            <span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span>4.8</span>
+                        </span>
+                        <span>•</span>
+                        <span id="txtActiveStudio">Studio Name</span>
+                        <span>•</span>
+                        <span id="txtActiveTotalEp">0 Episodes</span>
+                    </div>
+
+                    <!-- Filler footprint progress indicator bar -->
+                    <div class="mt-5 w-full bg-white/5 rounded-full h-2 overflow-hidden flex">
+                        <div id="barCanon" class="bg-green-600 h-full" style="width: 0%" title="Canon"></div>
+                        <div id="barMixed" class="bg-orange-500 h-full" style="width: 0%" title="Mixed"></div>
+                        <div id="barFiller" class="bg-red-600 h-full" style="width: 0%" title="Filler"></div>
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] font-bold text-on-surface-variant mt-2 px-1">
+                        <span>Filler footprint ratio: <span id="txtFillerRatioText" class="text-primary">0%</span></span>
+                        <span class="flex gap-3">
+                            <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-green-600"></span> Canon</span>
+                            <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-orange-500"></span> Mixed</span>
+                            <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-red-600"></span> Filler</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KPI Summary Counters -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <!-- Canon KPI Card -->
+                <div class="glass-panel p-4 rounded-xl border border-white/5 flex items-center justify-between glow-canon">
+                    <div>
+                        <span class="text-label-md text-on-surface-variant font-bold uppercase tracking-wider block">Canon Episodes</span>
+                        <span id="cntCanonVal" class="font-display-lg text-[2rem] text-green-500 font-extrabold leading-none mt-1 inline-block">0</span>
+                    </div>
+                    <span class="material-symbols-outlined text-green-500 text-[36px] bg-green-950/30 p-2 rounded-full">check_circle</span>
+                </div>
+                
+                <!-- Mixed KPI Card -->
+                <div class="glass-panel p-4 rounded-xl border border-white/5 flex items-center justify-between glow-mixed">
+                    <div>
+                        <span class="text-label-md text-on-surface-variant font-bold uppercase tracking-wider block">Mixed / Optional</span>
+                        <span id="cntMixedVal" class="font-display-lg text-[2rem] text-orange-500 font-extrabold leading-none mt-1 inline-block">0</span>
+                    </div>
+                    <span class="material-symbols-outlined text-orange-500 text-[36px] bg-orange-950/30 p-2 rounded-full">help</span>
+                </div>
+                
+                <!-- Filler KPI Card -->
+                <div class="glass-panel p-4 rounded-xl border border-white/5 flex items-center justify-between glow-filler">
+                    <div>
+                        <span class="text-label-md text-on-surface-variant font-bold uppercase tracking-wider block">Filler / Skip</span>
+                        <span id="cntFillerVal" class="font-display-lg text-[2rem] text-red-500 font-extrabold leading-none mt-1 inline-block">0</span>
+                    </div>
+                    <span class="material-symbols-outlined text-red-500 text-[36px] bg-red-950/30 p-2 rounded-full">cancel</span>
+                </div>
+            </div>
+
+            <!-- Filter Hub & List Section -->
+            <div class="glass-panel p-6 rounded-xl border border-white/5 flex flex-col gap-6">
+                <!-- Search & Filters Container -->
+                <div class="flex flex-col md:flex-row justify-between items-stretch md:items-center gap-4 border-b border-white/5 pb-4">
+                    <!-- Search Input -->
+                    <div class="flex-grow md:max-w-xs flex items-center bg-surface-container rounded-full px-4 py-2 border border-white/5 focus-within:border-primary/50 transition-all duration-200">
+                        <span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+                        <input id="txtEpisodeSearch" class="bg-transparent border-none focus:ring-0 text-body-sm text-on-surface placeholder:text-on-surface-variant w-full" placeholder="Search episode name / number..." type="text">
+                    </div>
+
+                    <!-- Filter Pills -->
+                    <div class="flex flex-wrap gap-2">
+                        <button class="chip-filter px-4 py-1.5 rounded-full bg-surface-container hover:bg-white/5 text-label-md font-semibold text-on-surface transition-all duration-300 chip-active" data-filter="all">All</button>
+                        <button class="chip-filter px-4 py-1.5 rounded-full bg-surface-container hover:bg-white/5 text-label-md font-semibold text-green-500 transition-all duration-300" data-filter="canon">Canon</button>
+                        <button class="chip-filter px-4 py-1.5 rounded-full bg-surface-container hover:bg-white/5 text-label-md font-semibold text-orange-500 transition-all duration-300" data-filter="mixed">Mixed</button>
+                        <button class="chip-filter px-4 py-1.5 rounded-full bg-surface-container hover:bg-white/5 text-label-md font-semibold text-red-500 transition-all duration-300" data-filter="filler">Filler</button>
+                        <button class="chip-filter px-4 py-1.5 rounded-full bg-surface-container hover:bg-white/5 text-label-md font-semibold text-on-surface-variant transition-all duration-300" data-filter="watched">Watched</button>
+                    </div>
+                </div>
+
+                <!-- Active Shortcut Buttons -->
+                <div class="flex justify-between items-center text-body-sm text-on-surface-variant">
+                    <span id="txtFilteredStats">Showing 0 of 0 Episodes</span>
+                    <div class="flex gap-4">
+                        <button id="btnMarkAllCanonWatched" class="text-primary hover:underline font-semibold flex items-center gap-1.5">
+                            <span class="material-symbols-outlined text-[16px]">done_all</span> Mark All Canon Watched
+                        </button>
+                        <span class="text-white/10">|</span>
+                        <button id="btnResetAnimeWatched" class="text-on-surface-variant hover:text-error hover:underline font-semibold flex items-center gap-1.5">
+                            <span class="material-symbols-outlined text-[16px]">restart_alt</span> Reset watched
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Episodes Grid List -->
+                <div id="episodeGridContainer" class="flex flex-col gap-3 min-h-[300px]">
+                    <!-- Dynamically populated rows -->
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<!-- BULK IMPORTER DRAWER OVERLAY -->
+<div id="importerModal" class="modal-overlay" aria-modal="true">
+    <div class="bg-surface-container-high/90 border border-white/10 backdrop-blur-2xl w-full max-w-2xl rounded-xl p-6 md:p-8 shadow-2xl relative animate-in fade-in zoom-in duration-300">
+        <!-- Close Button -->
+        <button id="btnImporterClose" class="absolute top-4 right-4 bg-black/60 hover:bg-primary-container text-white p-2 rounded-full backdrop-blur-md shadow-lg transition-all duration-300" title="Close">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+
+        <h2 class="font-display-lg text-headline-sm text-on-background flex items-center gap-3 border-b border-white/5 pb-4 mb-6">
+            <span class="material-symbols-outlined text-primary text-[28px]">publish</span>
+            Add / Import Anime Tracker
+        </h2>
+
+        <form id="importerForm" class="flex flex-col gap-5">
+            <!-- Basic Details -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-1.5">
+                    <label class="font-label-lg text-on-surface-variant uppercase tracking-wide text-[11px]" for="impAnimeTitle">Anime Title *</label>
+                    <input id="impAnimeTitle" class="w-full bg-surface-container border border-white/5 focus:border-primary focus:ring-0 rounded-lg py-2.5 px-4 text-on-surface input-glow transition-all font-body-sm" placeholder="e.g. Naruto Shippuden" type="text" required>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                    <label class="font-label-lg text-on-surface-variant uppercase tracking-wide text-[11px]" for="impAnimeGenre">Genre *</label>
+                    <input id="impAnimeGenre" class="w-full bg-surface-container border border-white/5 focus:border-primary focus:ring-0 rounded-lg py-2.5 px-4 text-on-surface input-glow transition-all font-body-sm" placeholder="e.g. Shonen, Action" type="text" required>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-1.5">
+                    <label class="font-label-lg text-on-surface-variant uppercase tracking-wide text-[11px]" for="impAnimeStudio">Studio</label>
+                    <input id="impAnimeStudio" class="w-full bg-surface-container border border-white/5 focus:border-primary focus:ring-0 rounded-lg py-2.5 px-4 text-on-surface input-glow transition-all font-body-sm" placeholder="e.g. Studio Pierrot" type="text">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                    <label class="font-label-lg text-on-surface-variant uppercase tracking-wide text-[11px]" for="impAnimePoster">Poster Image URL (optional)</label>
+                    <input id="impAnimePoster" class="w-full bg-surface-container border border-white/5 focus:border-primary focus:ring-0 rounded-lg py-2.5 px-4 text-on-surface input-glow transition-all font-body-sm" placeholder="https://..." type="url">
+                </div>
+            </div>
+
+            <!-- Preloaded Sample data trigger -->
+            <div class="bg-surface-container p-4 rounded-lg border border-white/5 flex justify-between items-center text-body-sm">
+                <div>
+                    <h4 class="font-semibold text-on-background">Quick Load Sample Data</h4>
+                    <p class="text-on-surface-variant text-[12px] mt-0.5">Want to populate the parser quickly with sample filler list?</p>
+                </div>
+                <button type="button" id="btnLoadImporterSample" class="bg-surface-container-high hover:bg-white/5 text-primary border border-primary/20 hover:border-primary/50 py-1.5 px-4 rounded-full font-label-md transition-all duration-300 text-body-sm">
+                    Load Naruto Sample
+                </button>
+            </div>
+
+            <!-- Bulk Raw Text -->
+            <div class="flex flex-col gap-1.5">
+                <div class="flex justify-between items-center">
+                    <label class="font-label-lg text-on-surface-variant uppercase tracking-wide text-[11px]" for="impEpisodesRaw">Bulk Episodes Data *</label>
+                    <span class="text-[11px] text-on-surface-variant italic">Format: Episode # | Name | Category</span>
+                </div>
+                <textarea id="impEpisodesRaw" class="w-full bg-surface-container border border-white/5 focus:border-primary focus:ring-0 rounded-lg py-3 px-4 text-on-surface input-glow transition-all font-body-sm outline-none resize-none h-44 placeholder:text-on-surface-variant" placeholder="Example format:
+1 | Enter: Naruto Uzumaki! | CANON
+2 | My Name is Konohamaru! | CANON
+3 | Sasuke and Sakura: Friends or Foes? | CANON
+4 | Pass or Fail: Survival Test | MIXED
+26 | Special Report: Live from the Forest of Death! | FILLER" required></textarea>
+                <div class="text-[11px] text-on-surface-variant leading-relaxed">
+                    💡 **Instructions**: Enter one episode per line. Separate the fields using a pipe `|`, dash `-`, or tab. Type can be **CANON** (green), **MIXED** (orange), or **FILLER** (red). Default type is Canon.
+                </div>
+            </div>
+
+            <!-- Actions buttons -->
+            <div class="mt-4 flex justify-end gap-3 border-t border-white/5 pt-4">
+                <button type="button" id="btnImporterCancel" class="border border-white/10 hover:border-white text-on-surface py-3 px-6 rounded-full font-label-lg active:scale-95 transition-all duration-300">
+                    Cancel
+                </button>
+                <button type="submit" class="bg-primary-container text-on-primary-container font-headline-sm font-bold py-3 px-8 rounded-full shadow-[0_0_20px_rgba(255,86,37,0.3)] hover:scale-105 active:scale-95 transition-all duration-300">
+                    Import and Tracker Active!
+                </button>
+            </div>
+        </form>
+
+    </div>
+</div>
+
+<!-- Toast Notifications for Feedback -->
+<div id="trackerToast" class="fixed bottom-8 right-8 z-[9999] bg-surface-container border border-primary/30 p-4 rounded-xl shadow-2xl translate-y-24 opacity-0 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] flex items-center gap-3 max-w-sm pointer-events-none">
+    <span class="material-symbols-outlined text-primary text-[24px]" id="toastIcon">check_circle</span>
+    <div>
+        <h4 class="font-headline-sm text-body-sm text-on-background font-bold" id="toastTitle">Success</h4>
+        <p class="text-label-md text-on-surface-variant mt-0.5" id="toastMessage">Tracker updated successfully.</p>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-background dark:bg-surface-container-lowest w-full py-stack-lg border-t border-surface-variant mt-12 relative z-10">
+    <div class="flex flex-col md:flex-row justify-between items-center px-container-margin-desktop gap-stack-md max-w-[1920px] mx-auto">
+        <div class="flex flex-col items-center md:items-start gap-2">
+            <span class="text-headline-sm font-display-lg font-black text-on-surface uppercase tracking-tight cursor-pointer" onclick="window.location.href='index.html';">AnimeVerse</span>
+            <p class="font-body-sm text-body-sm text-on-surface-variant opacity-80">© 2024 AnimeVerse. All rights reserved. Powered by Obsidian Engine.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-gutter">
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">DMCA</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Contact Support</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm opacity-80 hover:opacity-100" href="#">Discord Community</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Tracker Script logic -->
+<script src="tracker.js"></script>
+
+<script>
+    // Adjust header blur styling on scroll
+    window.addEventListener("scroll", () => {
+        const header = document.querySelector("header");
+        if (window.scrollY > 20) {
+            header.classList.add("bg-surface-container-lowest/80", "shadow-2xl");
+        } else {
+            header.classList.remove("bg-surface-container-lowest/80", "shadow-2xl");
+        }
+    });
+
+    // Check for user login integration matching index.html
+    document.addEventListener("DOMContentLoaded", () => {
+        const isLoggedIn = localStorage.getItem("animeverse_logged_in") === "true";
+        const navLoginBtn = document.getElementById("navLoginBtn");
+        const navProfileBtn = document.getElementById("navProfileBtn");
+
+        if (isLoggedIn) {
+            if (navLoginBtn) {
+                navLoginBtn.innerHTML = `
+                    <span class="material-symbols-outlined text-[16px] animate-[pulseGlow_1s_infinite_alternate] mr-1" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+                    Member
+                `;
+                navLoginBtn.classList.remove('bg-primary-container', 'text-on-primary-fixed-variant');
+                navLoginBtn.classList.add('bg-green-600/90', 'text-white', 'shadow-[0_0_15px_rgba(22,163,74,0.4)]');
+                navLoginBtn.onclick = () => {
+                    window.location.href = "profile.html";
+                };
+            }
+            if (navProfileBtn) {
+                navProfileBtn.onclick = () => {
+                    window.location.href = "profile.html";
+                };
+            }
+        } else {
+            if (navLoginBtn) {
+                navLoginBtn.onclick = () => {
+                    window.location.href = "login.html?tab=login";
+                };
+            }
+            if (navProfileBtn) {
+                navProfileBtn.onclick = () => {
+                    window.location.href = "login.html?tab=signup";
+                };
+            }
+        }
+    });
+</script>
+
+</body>
+</html>

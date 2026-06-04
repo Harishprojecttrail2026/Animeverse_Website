@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    
+    <!-- SEO Optimization -->
+    <title>Drama Classics - AnimeVerse</title>
+    <meta name="description" content="Dive into emotional and character-driven journeys with Drama Classics, a premium high-fidelity catalog of legendary drama anime on AnimeVerse. Search instantly, view details, and read community reviews."/>
+    <meta name="keywords" content="anime, drama, classics, your lie in april, a silent voice, clannad, violet evergarden, cyberpunk design, dark mode"/>
+    <meta name="author" content="AnimeVerse Team"/>
+
+    <!-- OpenGraph / Social Meta Tags -->
+    <meta property="og:title" content="Drama Classics — AnimeVerse"/>
+    <meta property="og:description" content="Dive into stories that define the human condition. From heart-wrenching tragedies to inspiring tales of resilience, explore these legendary titles."/>
+    <meta property="og:type" content="website"/>
+
+    <!-- Fonts & Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#b12d00",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "surface-tint": "#ffb5a0",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "primary": "#ffb5a0",
+                        "on-tertiary-container": "#2a2a2a",
+                        "tertiary-fixed": "#e5e2e1",
+                        "primary-container": "#ff5625",
+                        "primary-fixed": "#ffdbd1",
+                        "surface-variant": "#353534",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-surface": "#e5e2e1",
+                        "outline-variant": "#5d4038",
+                        "outline": "#ad887e",
+                        "surface-dim": "#131313",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary": "#c6c6c7",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#c8c6c5",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface-container-highest": "#353534",
+                        "primary-fixed-dim": "#ffb5a0",
+                        "on-primary-container": "#541100",
+                        "tertiary-container": "#929090",
+                        "on-secondary-fixed-variant": "#454747",
+                        "surface-container-low": "#1c1b1b",
+                        "on-error": "#690005",
+                        "inverse-on-surface": "#313030",
+                        "on-background": "#e5e2e1",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-container": "#b4b5b5",
+                        "secondary-container": "#454747",
+                        "surface-container": "#201f1f",
+                        "on-surface-variant": "#e7bdb2",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "surface-bright": "#3a3939",
+                        "on-primary-fixed": "#3b0900",
+                        "on-primary": "#601400",
+                        "on-secondary": "#2f3131",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-tertiary": "#313030",
+                        "on-primary-fixed-variant": "#872000",
+                        "inverse-surface": "#e5e2e1",
+                        "surface": "#131313",
+                        "background": "#131313"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "stack-md": "16px",
+                        "gutter": "16px",
+                        "container-margin-desktop": "64px",
+                        "stack-sm": "8px",
+                        "container-margin-mobile": "20px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "label-lg": ["Inter"],
+                        "display-lg": ["Sora"],
+                        "headline-lg": ["Sora"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Sora"],
+                        "headline-sm": ["Sora"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #e5e2e1;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(255, 181, 160, 0.3);
+        }
+        .text-glow {
+            text-shadow: 0 0 8px rgba(255, 181, 160, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-obsidian { background-color: #0a0a0a; }
+
+        /* Custom episode rows for modal guide */
+        .episode-modal-row {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 10px 14px;
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+        }
+        
+        .episode-modal-row:hover {
+            transform: translateX(4px);
+            background: rgba(255, 255, 255, 0.04);
+        }
+        
+        /* Canon row styles */
+        .row-canon {
+            border-left: 4px solid #22c55e !important;
+            box-shadow: inset 0 0 10px rgba(34, 197, 94, 0.02);
+        }
+        .row-canon:hover {
+            border-color: rgba(34, 197, 94, 0.4);
+            box-shadow: 0 0 15px rgba(34, 197, 94, 0.15), inset 0 0 10px rgba(34, 197, 94, 0.05);
+        }
+        
+        /* Mixed row styles */
+        .row-mixed {
+            border-left: 4px solid #f97316 !important;
+            box-shadow: inset 0 0 10px rgba(249, 115, 22, 0.02);
+        }
+        .row-mixed:hover {
+            border-color: rgba(249, 115, 22, 0.4);
+            box-shadow: 0 0 15px rgba(249, 115, 22, 0.15), inset 0 0 10px rgba(249, 115, 22, 0.05);
+        }
+        
+        /* Filler row styles */
+        .row-filler {
+            border-left: 4px solid #ef4444 !important;
+            box-shadow: inset 0 0 10px rgba(239, 68, 68, 0.02);
+        }
+        .row-filler:hover {
+            border-color: rgba(239, 68, 68, 0.4);
+            box-shadow: 0 0 15px rgba(239, 68, 68, 0.15), inset 0 0 10px rgba(239, 68, 68, 0.05);
+        }
+    </style>
+    <!-- Aligns strictly with c:/AnimeVerse/style.css to pull radial pulse neon glow backgrounds and scrollbar rules -->
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body class="font-body-md text-on-background selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col relative overflow-x-hidden">
+
+<!-- Top Navigation Bar -->
+<nav class="bg-transparent backdrop-blur-xl dark:bg-transparent docked full-width top-0 sticky z-50 border-b border-white/10 shadow-2xl transition-all duration-300">
+    <div class="flex justify-between items-center w-full px-container-margin-desktop py-4 max-w-[1920px] mx-auto relative z-10">
+        <div class="font-display-lg text-headline-md font-extrabold tracking-tighter text-primary-container uppercase cursor-pointer hover:scale-[1.02] active:scale-95 transition-transform" onclick="window.location.href='index.html';">
+            AnimeVerse
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="text-on-surface hover:text-primary transition-colors duration-300 font-label-lg text-label-lg" href="index.html">Trending</a>
+            <a class="text-primary font-bold border-b-2 border-primary-container pb-1 font-label-lg text-label-lg" href="genres.html">Genres</a>
+            <a class="text-on-surface hover:text-primary transition-colors duration-300 font-label-lg text-label-lg" href="tracker.html">Episode Tracker</a>
+            <a class="text-on-surface hover:text-primary transition-colors duration-300 font-label-lg text-label-lg" href="index.html">Movies</a>
+            <a class="text-on-surface hover:text-primary transition-colors duration-300 font-label-lg text-label-lg" href="index.html">Community</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <div class="hidden sm:flex bg-surface-container-high rounded-full px-4 py-2 items-center gap-2 border border-outline/20">
+                <span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+                <input class="bg-transparent border-none focus:ring-0 text-body-sm text-on-surface w-32 md:w-48 placeholder:text-on-surface-variant" id="searchDramaInput" placeholder="Search drama..." type="text"/>
+            </div>
+            <button id="navProfileBtn" class="material-symbols-outlined text-primary scale-95 active:scale-90 transition-transform text-[28px] focus:outline-none flex items-center justify-center" aria-label="Profile">account_circle</button>
+            <button id="navLoginBtn" class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-lg text-label-lg hover:scale-105 transition-all duration-200">Login</button>
+        </div>
+    </div>
+</nav>
+
+<!-- Main content -->
+<main class="min-h-screen pt-stack-lg pb-stack-lg px-container-margin-mobile md:px-container-margin-desktop max-w-5xl mx-auto relative z-10 flex-grow">
+    <!-- Genre Header -->
+    <header class="mb-stack-lg space-y-2">
+        <div class="flex items-center gap-2 text-primary font-bold uppercase tracking-widest text-label-md">
+            <span class="w-8 h-[2px] bg-primary"></span>
+            Top Recommendations
+        </div>
+        <h1 class="font-display-lg text-display-lg text-glow text-white">Drama Classics</h1>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Dive into stories that define the human condition. From heart-wrenching tragedies to inspiring tales of resilience, these legendary titles explore the depths of emotion and the beauty of connection.
+        </p>
+    </header>
+
+    <!-- Anime List Content -->
+    <div class="flex flex-col gap-8" id="dramaCardsContainer">
+        <!-- Entry 1: Your Lie in April -->
+        <div class="group flex flex-col md:flex-row bg-surface-container-low rounded-lg overflow-hidden border border-outline/10 hover:border-primary/30 transition-all duration-300 hover:bg-surface-container shadow-xl cursor-pointer" onclick="openDetailModal('your_lie_in_april')">
+            <div class="relative w-full md:w-48 h-72 shrink-0 overflow-hidden">
+                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A cinematic, emotional anime-style illustration of a grand piano bathed in soft, golden sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLFDCWOexYJ0k3oP5jfEVF6D82iXixFdPGf06TxXmSATFZqw1yI0e9UxfBIRoRIUUMRG5JyzHl-gO0TNbY-75YYgqUnC67CycyLYoXRGlezrItbO8guOjngvRBIXxFwS9C2rgBdO8Hwe23wtAB9xCf4c5YFnIh7tkTlG9yOCs5cifCEDSkr-gXFlIzH7_u6deNB-_YMVcHdDj2GCIUNT7mAxTCmUco7iFjYzsw_5orHFHyaqa1afPdcsm6KJ4B8r6Sway_m_jDWA"/>
+                <div class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-2 py-1 rounded-sm font-label-md text-label-md">01</div>
+            </div>
+            <div class="p-stack-md flex flex-col justify-center flex-grow">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+                    <div class="space-y-1">
+                        <h2 class="font-headline-md text-headline-md text-on-surface">Your Lie in April</h2>
+                        <div class="flex items-center gap-1 text-primary">
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 0.5;">star</span>
+                            <span class="ml-2 font-label-md text-label-md text-on-surface-variant">4.9 Rating</span>
+                        </div>
+                    </div>
+                    <button class="flex items-center gap-2 px-6 py-3 bg-secondary-container text-on-secondary-container rounded-full font-label-lg text-label-lg group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300 hover:scale-105 active:scale-95">
+                        View More
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                    </button>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">A piano prodigy who lost his ability to hear music after a personal tragedy finds his world colorized again by a free-spirited violinist.</p>
+            </div>
+        </div>
+
+        <!-- Entry 2: A Silent Voice -->
+        <div class="group flex flex-col md:flex-row bg-surface-container-low rounded-lg overflow-hidden border border-outline/10 hover:border-primary/30 transition-all duration-300 hover:bg-surface-container shadow-xl cursor-pointer" onclick="openDetailModal('a_silent_voice')">
+            <div class="relative w-full md:w-48 h-72 shrink-0 overflow-hidden">
+                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An evocative anime-style scene of a quiet school hallway at sunset." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz3Y5zwQ1HTiNmkojrIr43Y0oZgGYMlEU4IklIFt-TA8I_f5AVR7azKTjDFZZHLvk_cIEv-MNAf0vSu_hSWXKGlLBoE19ttXMrqqFxf_5Q3joMAIW8LkR5c7y3aTUyh8gQb4eIX9IBBf86crvTf5yfQUpT7AZfcyuwvfkqmHVfdHF9KUSI8OrryZKvjVnECmflOQj_wNuvZdFJw_iETw3ujqMSqtIq4X-NSVz57ZnemuWS5-TxZnY0o1ArnLsSxu1Zz0iY5tS4Kw"/>
+                <div class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-2 py-1 rounded-sm font-label-md text-label-md">02</div>
+            </div>
+            <div class="p-stack-md flex flex-col justify-center flex-grow">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+                    <div class="space-y-1">
+                        <h2 class="font-headline-md text-headline-md text-on-surface">A Silent Voice</h2>
+                        <div class="flex items-center gap-1 text-primary">
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="ml-2 font-label-md text-label-md text-on-surface-variant">5.0 Rating</span>
+                        </div>
+                    </div>
+                    <button class="flex items-center gap-2 px-6 py-3 bg-secondary-container text-on-secondary-container rounded-full font-label-lg text-label-lg group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300 hover:scale-105 active:scale-95">
+                        View More
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                    </button>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">A young man seeks to make amends with a deaf girl he once bullied in elementary school, embarking on a journey of redemption.</p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-background dark:bg-surface-container-lowest w-full py-stack-lg border-t border-surface-variant relative z-10 mt-auto">
+    <div class="flex flex-col md:flex-row justify-between items-center px-container-margin-desktop gap-stack-md max-w-[1920px] mx-auto">
+        <div class="flex flex-col gap-2 items-center md:items-start">
+            <div class="text-headline-sm font-display-lg font-black text-on-surface cursor-pointer uppercase hover:text-primary transition-colors" onclick="window.location.href='index.html';">AnimeVerse</div>
+            <p class="text-on-surface-variant font-body-sm text-body-sm">© 2024 AnimeVerse. All rights reserved. Powered by Obsidian Engine.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-6">
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm text-body-sm" href="#">Privacy Policy</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm text-body-sm" href="#">Terms of Service</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm text-body-sm" href="#">DMCA</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm text-body-sm" href="#">Contact Support</a>
+            <a class="text-on-surface-variant hover:text-primary underline decoration-primary transition-all font-body-sm text-body-sm" href="#">Discord Community</a>
+        </div>
+        <div class="flex gap-4">
+            <span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">public</span>
+            <span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">alternate_email</span>
+            <span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">rss_feed</span>
+        </div>
+    </div>
+</footer>
+
+<!-- Mobile Navigation Shell (Bottom Bar) -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-surface-container-lowest backdrop-blur-xl border-t border-white/5 z-50 px-6 py-3 flex justify-between items-center">
+    <button class="flex flex-col items-center gap-1 text-on-surface-variant" onclick="window.location.href='index.html';">
+        <span class="material-symbols-outlined">home</span>
+        <span class="text-[10px] font-label-md">Home</span>
+    </button>
+    <button class="flex flex-col items-center gap-1 text-primary" onclick="window.location.href='genres.html';">
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+        <span class="text-[10px] font-label-md">Genres</span>
+    </button>
+    <button class="flex flex-col items-center gap-1 text-on-surface-variant" onclick="window.location.href='index.html';">
+        <span class="material-symbols-outlined">movie</span>
+        <span class="text-[10px] font-label-md">Movies</span>
+    </button>
+    <button class="flex flex-col items-center gap-1 text-on-surface-variant" onclick="window.location.href='index.html';">
+        <span class="material-symbols-outlined">forum</span>
+        <span class="text-[10px] font-label-md">Social</span>
+    </button>
+</div>
+
+<!-- Immersive Anime Details Modal Overlay -->
+<dialog id="detailModal" class="modal-overlay" aria-modal="true"></dialog>
+
+<!-- Back to top button -->
+<button class="fixed bottom-8 right-8 bg-primary text-on-primary-fixed p-4 rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 hover:scale-110 active:scale-95 z-40" id="backToTop">
+    <span class="material-symbols-outlined">expand_less</span>
+</button>
+
+<script>
+    // 1. Data Base of Drama Classics
+    const DRAMA_DATABASE = {
+        "your_lie_in_april": {
+            id: "your_lie_in_april",
+            title: "Your Lie in April",
+            rating: "4.9",
+            episodes: 22,
+            year: 2014,
+            studio: "A-1 Pictures",
+            status: "Completed",
+            genres: ["Drama", "Music", "Romance"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCLFDCWOexYJ0k3oP5jfEVF6D82iXixFdPGf06TxXmSATFZqw1yI0e9UxfBIRoRIUUMRG5JyzHl-gO0TNbY-75YYgqUnC67CycyLYoXRGlezrItbO8guOjngvRBIXxFwS9C2rgBdO8Hwe23wtAB9xCf4c5YFnIh7tkTlG9yOCs5cifCEDSkr-gXFlIzH7_u6deNB-_YMVcHdDj2GCIUNT7mAxTCmUco7iFjYzsw_5orHFHyaqa1afPdcsm6KJ4B8r6Sway_m_jDWA",
+            synopsis: "A piano prodigy who lost his ability to hear music after a personal tragedy finds his world colorized again by a free-spirited violinist.",
+            characters: ["Kousei Arima", "Kaori Miyazono", "Tsubaki Sawabe", "Ryouta Watari"],
+            reviews: [
+                { user: "MelodyHeart", text: "A beautiful, devastating masterpiece. The music and colors perfectly represent their emotions." },
+                { user: "PianoProdigy", text: "I cried so much. The ending is unforgettable and beautifully written." }
+            ]
+        },
+        "a_silent_voice": {
+            id: "a_silent_voice",
+            title: "A Silent Voice",
+            rating: "5.0",
+            episodes: 1,
+            year: 2016,
+            studio: "Kyoto Animation",
+            status: "Completed",
+            genres: ["Drama", "Award Winning", "Shonen"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCz3Y5zwQ1HTiNmkojrIr43Y0oZgGYMlEU4IklIFt-TA8I_f5AVR7azKTjDFZZHLvk_cIEv-MNAf0vSu_hSWXKGlLBoE19ttXMrqqFxf_5Q3joMAIW8LkR5c7y3aTUyh8gQb4eIX9IBBf86crvTf5yfQUpT7AZfcyuwvfkqmHVfdHF9KUSI8OrryZKvjVnECmflOQj_wNuvZdFJw_iETw3ujqMSqtIq4X-NSVz57ZnemuWS5-TxZnY0o1ArnLsSxu1Zz0iY5tS4Kw",
+            synopsis: "A young man seeks to make amends with a deaf girl he once bullied in elementary school, embarking on a journey of redemption.",
+            characters: ["Shouya Ishida", "Shouko Nishimiya", "Yuzuru Nishimiya", "Naoka Ueno"],
+            reviews: [
+                { user: "KyotoFanatic", text: "Redemption done right. Nishimiya's struggles and Ishida's path to self-forgiveness are incredibly moving." },
+                { user: "RedemptionRoad", text: "Visual storytelling at its absolute peak. Every frame carries so much emotional weight." }
+            ]
+        },
+        "march_comes_in_like_a_lion": {
+            id: "march_comes_in_like_a_lion",
+            title: "March Comes in Like a Lion",
+            rating: "4.8",
+            episodes: 44,
+            year: 2016,
+            studio: "Shaft",
+            status: "Completed",
+            genres: ["Drama", "Slice of Life", "Game"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBRYWMlLOEhv8lpehc-VaKbF18Vffu-xeI4FZvUYRecPCLy97MM4mHIMxenGqpVXQD8Zn-Bj-ZVnPbP9MvYqMg2Jh5xwMb4cGBvZesnM3sJmyG4QCBJKdQwXLbkBWiySSdsSwC43wiYbq36S07IIi8VwX4aNiC_ymmXxsj0s7Mn9cMUyVH6hk5W1vTTS_HBpANMHOcKVCjNq5t-9g8RIx-IWSqobLq28BGFIOo4KtxmBnET1sMrbmPsxVaNup3WjxN6lv9CHddeWQ",
+            synopsis: "An elite shogi player living in isolation slowly begins to open up his heart after befriending three sisters and their grandfather.",
+            characters: ["Rei Kiriyama", "Akari Kawamoto", "Hinata Kawamoto", "Momo Kawamoto"],
+            reviews: [
+                { user: "ShogiMaster", text: "A masterclass in depicting depression and recovery. The Kawamoto family is the warmest thing ever." },
+                { user: "ShaftAngles", text: "Shaft's artistic choices elevate this show into a literal work of art. Absolutely stellar." }
+            ]
+        },
+        "clannad_after_story": {
+            id: "clannad_after_story",
+            title: "Clannad: After Story",
+            rating: "5.0",
+            episodes: 24,
+            year: 2008,
+            studio: "Kyoto Animation",
+            status: "Completed",
+            genres: ["Drama", "Romance", "Supernatural"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAKFkwCet-esqvmQJGwnhe3BlD15jRsTYbdsu_xDKb8zAqAKoavdDZAzY9CxUtKktW6FfxBB6uASWQ9tN5c8aXRkim0HcBpGRVo_wOaxWAsWX5asXhicNDd4DYbqDE86XLGZrsJ1uVANAnx5JFg8A912u35X5SKz6QfBZDP0iq5_X78mWY0bjZkf8h2aL9ZZmeAB-ljevD1-SAPdwmHnBJRyXthmguKgrz5cV_zrAe2Dm3WetHXGBYuF76mnRQDVykp6fnirbI9gA",
+            synopsis: "Following Tomoya and Nagisa as they navigate the joys and hardships of adulthood, this story is a poignant exploration of family and love.",
+            characters: ["Tomoya Okazaki", "Nagisa Furukawa", "Ushio Okazaki", "Youhei Sunohara"],
+            reviews: [
+                { user: "DangoFamily", text: "The undisputed king of tearjerkers. The transition from high school to adulthood is beautiful and harsh." },
+                { user: "KeyLover", text: "Ushio and Tomoya's flower field scene lives rent-free in my mind. Bring tissues!" }
+            ]
+        },
+        "violet_evergarden": {
+            id: "violet_evergarden",
+            title: "Violet Evergarden",
+            rating: "4.9",
+            episodes: 13,
+            year: 2018,
+            studio: "Kyoto Animation",
+            status: "Completed",
+            genres: ["Drama", "Fantasy", "Sci-Fi"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDgo6qWuwL_56AG0QFAueVFE_u-K0esNsr3odTqF1edKvPcDcwExz_lNME7WldRZGXO6TdNLXZ5Kq7yKNcQ28F5toEWLVWBPmzc2sPC5fbRNUSPa5KKOouLI4ix2D3qZ_rLK07IMwKzrmNNxf7j-o40fqOaMQUIiIIcQtbSj9DQd4c7vivwA_CmQKHgIB68yB_WICwG_ufbQCxIRli6oYA2q948lbeX79zx_iq3OLU62o6rZifraywne_t9itys3RPO8Edn5PrOvQ",
+            synopsis: "An ex-soldier known as an 'Auto Memory Doll' writes letters for others, seeking to understand the meaning of the words 'I love you.'",
+            characters: ["Violet Evergarden", "Gilbert Bougainvillea", "Claudia Hodgins", "Cattleya Baudelaire"],
+            reviews: [
+                { user: "AutoMemoryDoll", text: "Episode 10 broke me entirely. The growth of Violet from a weapon to a human is peerless." },
+                { user: "LetterWriter", text: "Stunningly beautiful animation, easily the most gorgeous show Kyoto Animation has ever animated." }
+            ]
+        },
+        "monster": {
+            id: "monster",
+            title: "Monster",
+            rating: "4.7",
+            episodes: 74,
+            year: 2004,
+            studio: "Madhouse",
+            status: "Completed",
+            genres: ["Drama", "Mystery", "Psychological", "Thriller"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDc3kLrendXe9JWNAoPWPtzpoJ1klKMoF8QcN671up74Y02rEsYI-Gz6yrMN_54_Kv2UKbPXOb7HvTHt-7OM9-Xve8mG2y1X43_v4lI0hMtDTI6Hac3CaPs9Txy30viTa-jSpSDXkgWh_7oXuPXnmZ1gPCLmtrz7re3TZ2wtbI0ppHnVAWZT-K7HBnozwlwpPrsOmXFjiy4bgRttZ7vv37tFsr9sC2nK8uFvkgi1K1wsU9QM1jqow06f14IeMltySH7mea9U0QYgg",
+            synopsis: "A brilliant neurosurgeon's life is turned upside down when he discovers that the boy he saved years ago has grown into a cold-blooded killer.",
+            characters: ["Kenzo Tenma", "Johan Liebert", "Nina Fortner", "Heinrich Lunge"],
+            reviews: [
+                { user: "JohanDidNothingWrong", text: "The greatest psychological drama of all time. Johan Liebert is a terrifyingly brilliant antagonist." },
+                { user: "TenmaStruggle", text: "A slow burn that pays off in every single episode. The moral dilemmas are top-tier." }
+            ]
+        },
+        "anohana": {
+            id: "anohana",
+            title: "Anohana",
+            rating: "4.9",
+            episodes: 11,
+            year: 2011,
+            studio: "A-1 Pictures",
+            status: "Completed",
+            genres: ["Drama", "Supernatural", "Slice of Life"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCtdid3nEpCbGpsGK5lj1Loh4X0aInYFPyFJlbHSHFrnHZ_iWgo1E6VLnq6VSPkwUP00s9G_JcpIm5c68ZFuoLBZ9QcePo3ioKVaAQgqttrzOONKCXHpMA1FxVneF2piBa54l09u4sAMKgrp4pBjJDKnEMlcty1i9Yh-FW8M0rg7tE48Lje-nwlhytwu3M2QWgOr47zVOxf5QN3zACOy06nsH2SjyENdbTDI3qE9wL5UQpWrZCob3Sr5a3vbL2mYXo9QkhdpFCHDw",
+            synopsis: "A group of childhood friends drift apart after the death of one of their own, only to be brought back together by her ghost.",
+            characters: ["Jinta Yadomi (Jintan)", "Meiko Honma (Menma)", "Naruko Anjo (Anaru)", "Atsumu Matsuyuki (Yukiatsu)"],
+            reviews: [
+                { user: "MenmaFound", text: "Menma, we found you! That hide-and-seek scene at the end kills me every time." },
+                { user: "SecretBase", text: "The theme song alone brings back all the emotions. Such a realistic portrayal of grief." }
+            ]
+        },
+        "steins_gate": {
+            id: "steins_gate",
+            title: "Steins;Gate",
+            rating: "5.0",
+            episodes: 24,
+            year: 2011,
+            studio: "White Fox",
+            status: "Completed",
+            genres: ["Drama", "Sci-Fi", "Suspense"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCp39azwqkHpE1kMlmTXbG7UHeVBhPLz8laCJ6M3ufmTDsbpjlCOCvClBubkT83onQLHO9w-kgPyYzx9ABfUPRdm0Vv44PlDdz_hAieqgcNjFqy43uYPFrCPqMtfAIg7XLZlB6NeW7v62tpgn1geDJkUYFk0pv-QtKw6FbA9Ewgq3rFGEzhfDIJjwsSwuWxhsuSH8hTRJODZ_7KFszCor9mTQfyUu5Vx8fZAleIcLZyhCW4tJVwyI23uYxOlB2euiKMYi7T3A8JSw",
+            synopsis: "A self-proclaimed mad scientist accidentally discovers a method for sending messages to the past, triggering a series of tragic events.",
+            characters: ["Rintarou Okabe", "Kurisu Makise", "Mayuri Shiina", "Itaru Hashida"],
+            reviews: [
+                { user: "ElPsyCongroo", text: "The transition from sci-fi comedy to pure heart-wrenching psychological drama is phenomenal. 10/10." },
+                { user: "ChristinaFan", text: "Okabe's desperation to save Mayuri and Kurisu is one of the most intense drama arcs ever." }
+            ]
+        },
+        "fruits_basket": {
+            id: "fruits_basket",
+            title: "Fruits Basket",
+            rating: "4.8",
+            episodes: 63,
+            year: 2019,
+            studio: "TMS Entertainment",
+            status: "Completed",
+            genres: ["Drama", "Romance", "Supernatural"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAwDjike9K3goHFEkK1V8BDvrrjEJgVZW4CQ9pM3L-_TQw6Iu8IimrXzjxXNFutUMwHZ7YYnf2MFQDp4uIBa9dR7v40Yhk13Iv458vwSYZd_fjr0a9RTDpA1lnBQISN-w1u6khJmSUFw1XxBRD--4VRtEsZQPUzasS99M6geXsmfEKmfifjQJTkSrIaog461zt3tiQ74WBQfQ3pQ7UUl1_UIi_i_Yj07jLZMbxmxf6ihL3EJqA074gDFVEt3U1j2IIKPIlSWsU8vA",
+            synopsis: "An optimistic high school girl discovers the secret of the mysterious Soma family, who are cursed by the spirits of the Chinese Zodiac.",
+            characters: ["Tohru Honda", "Kyo Soma", "Yuki Soma", "Shigure Soma"],
+            reviews: [
+                { user: "TohruSmile", text: "Tohru Honda is an angel. The way she heals the trauma of every Zodiac member is beautifully emotional." },
+                { user: "ZodiacCurse", text: "The 2019 adaptation covers the whole manga perfectly. A deep exploration of family trauma and acceptance." }
+            ]
+        },
+        "to_your_eternity": {
+            id: "to_your_eternity",
+            title: "To Your Eternity",
+            rating: "4.7",
+            episodes: 40,
+            year: 2021,
+            studio: "Brain's Base / Drive",
+            status: "Completed",
+            genres: ["Drama", "Fantasy", "Adventure"],
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDkaomwj49Jift9uJRxgcF3lkKNxwmmmolA7VEOrYAuXnA-RYJ_Y9ArkXowUePGRLjfX7lBYW1gZuPJamr72yzmoIVKO2r-XqYOBcMSiJXO1Afrl958gr3S7Oud2somK9OG-o6St88FjgmS8e_u3Y--40z2SMAEpUuLUUjpqDfNIyEvLg8MLvRBNCuQFINtxBJNl2d9VQ1WAPYXH_zniGfvgQdIuu1AHYgrSfcMpkpFHRkIq6UnSxJOLOQvwBUpXajgOQwp_-Lfsw",
+            synopsis: "An immortal being takes the form of those it encounters, learning what it truly means to be human through pain and loss.",
+            characters: ["Fushi", "Gugu", "March", "Pioran"],
+            reviews: [
+                { user: "FushiGrow", text: "Fushi's journey is incredibly beautiful and heartbreaking. Every companion teaches him so much." },
+                { user: "GuguHero", text: "Gugu's arc made me cry like a baby. A magnificent show about life, death, and human connection." }
+            ]
+        }
+    };
+
+    // 2. Extra dynamic entries rendered beautifully
+    const extraTitles = [
+        { key: "march_comes_in_like_a_lion", title: "March Comes in Like a Lion", rating: "4.8", plot: "An elite shogi player living in isolation slowly begins to open up his heart after befriending three sisters and their grandfather.", id: "03", image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBRYWMlLOEhv8lpehc-VaKbF18Vffu-xeI4FZvUYRecPCLy97MM4mHIMxenGqpVXQD8Zn-Bj-ZVnPbP9MvYqMg2Jh5xwMb4cGBvZesnM3sJmyG4QCBJKdQwXLbkBWiySSdsSwC43wiYbq36S07IIi8VwX4aNiC_ymmXxsj0s7Mn9cMUyVH6hk5W1vTTS_HBpANMHOcKVCjNq5t-9g8RIx-IWSqobLq28BGFIOo4KtxmBnET1sMrbmPsxVaNup3WjxN6lv9CHddeWQ" },
+        { key: "clannad_after_story", title: "Clannad: After Story", rating: "5.0", plot: "Following Tomoya and Nagisa as they navigate the joys and hardships of adulthood, this story is a poignant exploration of family and love.", id: "04", image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAKFkwCet-esqvmQJGwnhe3BlD15jRsTYbdsu_xDKb8zAqAKoavdDZAzY9CxUtKktW6FfxBB6uASWQ9tN5c8aXRkim0HcBpGRVo_wOaxWAsWX5asXhicNDd4DYbqDE86XLGZrsJ1uVANAnx5JFg8A912u35X5SKz6QfBZDP0iq5_X78mWY0bjZkf8h2aL9ZZmeAB-ljevD1-SAPdwmHnBJRyXthmguKgrz5cV_zrAe2Dm3WetHXGBYuF76mnRQDVykp6fnirbI9gA" },
+        { key: "violet_evergarden", title: "Violet Evergarden", rating: "4.9", plot: "An ex-soldier known as an 'Auto Memory Doll' writes letters for others, seeking to understand the meaning of the words 'I love you.'", id: "05", image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDgo6qWuwL_56AG0QFAueVFE_u-K0esNsr3odTqF1edKvPcDcwExz_lNME7WldRZGXO6TdNLXZ5Kq7yKNcQ28F5toEWLVWBPmzc2sPC5fbRNUSPa5KKOouLI4ix2D3qZ_rLK07IMwKzrmNNxf7j-o40fqOaMQUIiIIcQtbSj9DQd4c7vivwA_CmQKHgIB68yB_WICwG_ufbQCxIRli6oYA2q948lbeX79zx_iq3OLU62o6rZifraywne_t9itys3RPO8Edn5PrOvQ" },
+        { key: "monster", title: "Monster", rating: "4.7", plot: "A brilliant neurosurgeon's life is turned upside down when he discovers that the boy he saved years ago has grown into a cold-blooded killer.", id: "06", image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDc3kLrendXe9JWNAoPWPtzpoJ1klKMoF8QcN671up74Y02rEsYI-Gz6yrMN_54_Kv2UKbPXOb7HvTHt-7OM9-Xve8mG2y1X43_v4lI0hMtDTI6Hac3CaPs9Txy30viTa-jSpSDXkgWh_7oXuPXnmZ1gPCLmtrz7re3TZ2wtbI0ppHnVAWZT-K7HBnozwlwpPrsOmXFjiy4bgRttZ7vv37tFsr9sC2nK8uFvkgi1K1wsU9QM1jqow06f14IeMltySH7mea9U0QYgg" },
+        { key: "anohana", title: "Anohana", rating: "4.9", plot: "A group of childhood friends drift apart after the death of one of their own, only to be brought back together by her ghost.", id: "07", image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCtdid3nEpCbGpsGK5lj1Loh4X0aInYFPyFJlbHSHFrnHZ_iWgo1E6VLnq6VSPkwUP00s9G_JcpIm5c68ZFuoLBZ9QcePo3ioKVaAQgqttrzOONKCXHpMA1FxVneF2piBa54l09u4sAMKgrp4pBjJDKnEMlcty1i9Yh-FW8M0rg7tE48Lje-nwlhytwu3M2QWgOr47zVOxf5QN3zACOy06nsH2SjyENdbTDI3qE9wL5UQpWrZCob3Sr5a3vbL2mYXo9QkhdpFCHDw" },
+        { key: "steins_gate", title: "Steins;Gate", rating: "5.0", plot: "A self-proclaimed mad scientist accidentally discovers a method for sending messages to the past, triggering a series of tragic events.", id: "08", image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCp39azwqkHpE1kMlmTXbG7UHeVBhPLz8laCJ6M3ufmTDsbpjlCOCvClBubkT83onQLHO9w-kgPyYzx9ABfUPRdm0Vv44PlDdz_hAieqgcNjFqy43uYPFrCPqMtfAIg7XLZlB6NeW7v62tpgn1geDJkUYFk0pv-QtKw6FbA9Ewgq3rFGEzhfDIJjwsSwuWxhsuSH8hTRJODZ_7KFszCor9mTQfyUu5Vx8fZAleIcLZyhCW4tJVwyI23uYxOlB2euiKMYi7T3A8JSw" },
+        { key: "fruits_basket", title: "Fruits Basket", rating: "4.8", plot: "An optimistic high school girl discovers the secret of the mysterious Soma family, who are cursed by the spirits of the Chinese Zodiac.", id: "09", image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAwDjike9K3goHFEkK1V8BDvrrjEJgVZW4CQ9pM3L-_TQw6Iu8IimrXzjxXNFutUMwHZ7YYnf2MFQDp4uIBa9dR7v40Yhk13Iv458vwSYZd_fjr0a9RTDpA1lnBQISN-w1u6khJmSUFw1XxBRD--4VRtEsZQPUzasS99M6geXsmfEKmfifjQJTkSrIaog461zt3tiQ74WBQfQ3pQ7UUl1_UIi_i_Yj07jLZMbxmxf6ihL3EJqA074gDFVEt3U1j2IIKPIlSWsU8vA" },
+        { key: "to_your_eternity", title: "To Your Eternity", rating: "4.7", plot: "An immortal being takes the form of those it encounters, learning what it truly means to be human through pain and loss.", id: "10", image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDkaomwj49Jift9uJRxgcF3lkKNxwmmmolA7VEOrYAuXnA-RYJ_Y9ArkXowUePGRLjfX7lBYW1gZuPJamr72yzmoIVKO2r-XqYOBcMSiJXO1Afrl958gr3S7Oud2somK9OG-o6St88FjgmS8e_u3Y--40z2SMAEpUuLUUjpqDfNIyEvLg8MLvRBNCuQFINtxBJNl2d9VQ1WAPYXH_zniGfvgQdIuu1AHYgrSfcMpkpFHRkIq6UnSxJOLOQvwBUpXajgOQwp_-Lfsw" }
+    ];
+
+    const container = document.getElementById('dramaCardsContainer');
+    extraTitles.forEach(anime => {
+        const card = document.createElement('div');
+        card.className = "group flex flex-col md:flex-row bg-surface-container-low rounded-lg overflow-hidden border border-outline/10 hover:border-primary/30 transition-all duration-300 hover:bg-surface-container shadow-xl cursor-pointer";
+        card.setAttribute("onclick", `openDetailModal('${anime.key}')`);
+        card.innerHTML = `
+            <div class="relative w-full md:w-48 h-72 shrink-0 overflow-hidden">
+                <img src="${anime.image}" 
+                     data-alt="High-definition cinematic anime poster for ${anime.title} in the signature AnimeVerse style."
+                     class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                     loading="lazy">
+                <div class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-2 py-1 rounded-sm font-label-md text-label-md">${anime.id}</div>
+            </div>
+            <div class="p-stack-md flex flex-col justify-center flex-grow">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+                    <div class="space-y-1">
+                        <h2 class="font-headline-md text-headline-md text-on-surface">${anime.title}</h2>
+                        <div class="flex items-center gap-1 text-primary">
+                            ${'<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: \'FILL\' 1;">star</span>'.repeat(Math.floor(parseFloat(anime.rating)))}
+                            ${parseFloat(anime.rating) % 1 !== 0 ? '<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: \'FILL\' 0.5;">star</span>' : ''}
+                            <span class="ml-2 font-label-md text-label-md text-on-surface-variant">${anime.rating} Rating</span>
+                        </div>
+                    </div>
+                    <button class="flex items-center gap-2 px-6 py-3 bg-secondary-container text-on-secondary-container rounded-full font-label-lg text-label-lg group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300 hover:scale-105 active:scale-95">
+                        View More
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                    </button>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">${anime.plot}</p>
+            </div>
+        `;
+        container.appendChild(card);
+    });
+
+    // 3. Client-side Real-time Search Filter
+    const searchInput = document.getElementById('searchDramaInput');
+    if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase().trim();
+            const cards = document.querySelectorAll('#dramaCardsContainer > div');
+            cards.forEach(card => {
+                const title = card.querySelector('h2').textContent.toLowerCase();
+                const plot = card.querySelector('p').textContent.toLowerCase();
+                if (title.includes(query) || plot.includes(query)) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        });
+    }
+
+    // 4. Premium Auth State Management
+    document.addEventListener("DOMContentLoaded", () => {
+        const isLoggedIn = localStorage.getItem("animeverse_logged_in") === "true";
+        const navLoginBtn = document.getElementById("navLoginBtn");
+        const navProfileBtn = document.getElementById("navProfileBtn");
+
+        if (isLoggedIn) {
+            if (navLoginBtn) {
+                navLoginBtn.innerHTML = `
+                    <span class="material-symbols-outlined text-[16px] animate-[pulseGlow_1s_infinite_alternate] mr-1" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+                    Member
+                `;
+                navLoginBtn.classList.remove('bg-primary-container', 'text-on-primary-fixed-variant');
+                navLoginBtn.classList.add('bg-green-600/90', 'text-white', 'shadow-[0_0_15px_rgba(22,163,74,0.4)]');
+                navLoginBtn.onclick = () => {
+                    window.location.href = "profile.html";
+                };
+            }
+            if (navProfileBtn) {
+                navProfileBtn.onclick = () => {
+                    window.location.href = "profile.html";
+                };
+            }
+        } else {
+            if (navLoginBtn) {
+                navLoginBtn.onclick = () => {
+                    window.location.href = "login.html?tab=login";
+                };
+            }
+            if (navProfileBtn) {
+                navProfileBtn.onclick = () => {
+                    window.location.href = "login.html?tab=signup";
+                };
+            }
+        }
+    });
+
+    // 5. Immersive Anime Details Modal
+    const detailModal = document.getElementById("detailModal");
+
+    function openDetailModal(animeKey) {
+        const anime = DRAMA_DATABASE[animeKey];
+        if (!anime) return;
+
+        detailModal.innerHTML = `
+            <div class="bg-surface-container-high/90 border border-white/10 backdrop-blur-2xl w-full max-w-4xl h-[90vh] sm:h-auto sm:max-h-[85vh] rounded-lg overflow-hidden flex flex-col shadow-2xl relative animate-in fade-in zoom-in duration-300 text-left">
+                <!-- Close Button -->
+                <button class="absolute top-4 right-4 z-50 bg-black/60 hover:bg-primary-container text-white p-2 rounded-full backdrop-blur-md shadow-lg transition-all duration-300" id="modalCloseBtn" title="Close">
+                    <span class="material-symbols-outlined text-[20px]">close</span>
+                </button>
+                
+                <div class="flex-1 overflow-y-auto hide-scrollbar">
+                    <!-- Modal Hero Section -->
+                    <div class="relative h-64 sm:h-80 flex items-end">
+                        <div class="absolute inset-0">
+                            <img src="${anime.image}" alt="${anime.title}" class="w-full h-full object-cover blur-sm opacity-40">
+                            <div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/60 to-transparent"></div>
+                        </div>
+                        <div class="relative z-10 p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-end gap-6 w-full">
+                            <img src="${anime.image}" alt="${anime.title}" class="w-28 sm:w-36 aspect-[2/3] object-cover rounded-DEFAULT shadow-2xl border border-white/10 hover:scale-105 transition-transform duration-300">
+                            <div class="flex-1 min-w-0">
+                                <span class="bg-primary/20 text-primary border border-primary/30 text-label-md px-3 py-1 rounded-full uppercase tracking-wider mb-2 inline-block">
+                                    ${anime.genres.join(" / ")}
+                                </span>
+                                <h2 class="font-display-lg text-headline-lg sm:text-display-lg text-on-background tracking-tight leading-none truncate">${anime.title}</h2>
+                                <div class="flex items-center gap-4 text-body-sm text-on-surface-variant mt-2 font-semibold">
+                                    <span class="flex items-center gap-1">
+                                        <span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                                        <span class="text-primary">${anime.rating}</span>
+                                    </span>
+                                    <span>•</span>
+                                    <span>${anime.episodes} ${anime.episodes === 1 ? 'Movie' : 'Episodes'}</span>
+                                    <span>•</span>
+                                    <span>Released ${anime.year}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modal Body Content -->
+                    <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- Main details column -->
+                        <div class="md:col-span-2 flex flex-col gap-6">
+                            <!-- Hero Actions -->
+                            <div class="flex flex-wrap gap-4">
+                                <button class="bg-primary-container text-on-primary-fixed-variant px-6 py-3 rounded-full font-label-lg hover:scale-105 active:scale-95 transition-all duration-300 flex items-center gap-2 shadow-[0_0_15px_rgba(255,86,37,0.3)]" onclick="playMockTrailer('${anime.title}')">
+                                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">movie</span>
+                                    Watch Trailer
+                                </button>
+                            </div>
+
+                            <!-- Synopsis -->
+                            <div>
+                                <h3 class="font-display-lg text-headline-sm text-on-background mb-2">Synopsis</h3>
+                                <p class="font-body-md text-on-surface-variant leading-relaxed">${anime.synopsis}</p>
+                            </div>
+
+                            <!-- Key Characters -->
+                            <div>
+                                <h3 class="font-display-lg text-headline-sm text-on-background mb-3">Key Characters</h3>
+                                <div class="flex flex-wrap gap-2">
+                                    ${anime.characters.map(char => `<span class="bg-surface-container text-on-surface px-4 py-1.5 rounded-full font-label-md border border-white/5">${char}</span>`).join("")}
+                                </div>
+                            </div>
+
+                            <!-- Episodes Guide Section -->
+                            <div class="mt-6 border-t border-white/10 pt-6">
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-4 gap-4">
+                                    <h3 class="font-display-lg text-headline-sm text-glow text-on-background flex items-center gap-2">
+                                        <span class="material-symbols-outlined text-primary">format_list_bulleted</span>
+                                        Episodes Guide
+                                    </h3>
+                                    
+                                    <!-- Filter chips for episodes -->
+                                    <div class="flex items-center gap-1 bg-surface-container p-1 rounded-full border border-white/5" id="episodeModalFilters">
+                                        <button class="px-3 py-1 text-[11px] font-semibold rounded-full bg-primary text-on-primary-fixed-variant transition-all hover:scale-105 active:scale-95 font-label-md shadow-[0_0_10px_rgba(255,86,37,0.3)]" data-filter="all">All</button>
+                                        <button class="px-3 py-1 text-[11px] font-semibold rounded-full text-on-surface-variant hover:text-primary transition-all hover:scale-105 active:scale-95 font-label-md" data-filter="cannon">Canon</button>
+                                        <button class="px-3 py-1 text-[11px] font-semibold rounded-full text-on-surface-variant hover:text-primary transition-all hover:scale-105 active:scale-95 font-label-md" data-filter="mixed">Mixed</button>
+                                        <button class="px-3 py-1 text-[11px] font-semibold rounded-full text-on-surface-variant hover:text-primary transition-all hover:scale-105 active:scale-95 font-label-md" data-filter="filler">Filler</button>
+                                    </div>
+                                </div>
+                                
+                                <!-- Search Bar for Episodes -->
+                                <div class="mb-4 bg-surface-container rounded-lg p-2.5 flex items-center gap-2 border border-white/5 focus-within:border-primary/50 transition-all duration-300">
+                                    <span class="material-symbols-outlined text-on-surface-variant text-[18px]">search</span>
+                                    <input type="text" id="modalEpisodeSearch" class="bg-transparent border-none focus:ring-0 text-sm text-on-surface w-full placeholder:text-on-surface-variant outline-none" placeholder="Search episode number or title...">
+                                </div>
+
+                                <!-- Episodes Container -->
+                                <div class="flex flex-col gap-2 max-h-[350px] overflow-y-auto pr-1 hide-scrollbar" id="modalEpisodesContainer">
+                                    <!-- Loader -->
+                                    <div class="flex flex-col items-center justify-center py-12 text-on-surface-variant gap-2 animate-pulse" id="modalEpisodeLoader">
+                                        <span class="material-symbols-outlined text-[36px] animate-spin text-primary">sync</span>
+                                        <span class="text-xs font-semibold uppercase tracking-wider">Loading Chronological Episode Guide...</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sidebar info column -->
+                        <div class="bg-surface-container p-6 rounded-DEFAULT border border-white/5 h-fit flex flex-col gap-4">
+                            <div class="border-b border-white/5 pb-3">
+                                <span class="block text-label-md text-on-surface-variant mb-1 uppercase tracking-wider">Studio</span>
+                                <span class="font-headline-sm text-body-md text-on-surface">${anime.studio}</span>
+                            </div>
+                            <div class="border-b border-white/5 pb-3">
+                                <span class="block text-label-md text-on-surface-variant mb-1 uppercase tracking-wider">Status</span>
+                                <span class="font-headline-sm text-body-md text-primary">${anime.status}</span>
+                            </div>
+                            <div>
+                                <span class="block text-label-md text-on-surface-variant mb-1 uppercase tracking-wider">Release Year</span>
+                                <span class="font-headline-sm text-body-md text-on-surface">${anime.year}</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Live Interactive Review Subsystem -->
+                    <div class="p-6 sm:p-8 border-t border-white/10 bg-surface-container-lowest/30">
+                        <h3 class="font-display-lg text-headline-sm text-on-background mb-4 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary">forum</span>
+                            Community Reviews
+                        </h3>
+                        
+                        <form class="bg-surface-container p-6 rounded-DEFAULT border border-white/5 mb-6 flex flex-col gap-4" id="reviewForm">
+                            <span class="font-headline-sm text-body-md text-on-background">Write a Review</span>
+                            <textarea class="bg-surface-container-high/60 border border-white/5 rounded-lg p-3 text-body-sm text-on-surface placeholder:text-on-surface-variant focus:ring-1 focus:ring-primary focus:border-primary outline-none resize-none h-24" placeholder="Add your review (e.g. Magnificent story, touched my soul!)..." required id="reviewTextarea"></textarea>
+                            <button type="submit" class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-lg hover:scale-105 active:scale-95 transition-all duration-300 w-fit self-end shadow-md">Publish Review</button>
+                        </form>
+
+                        <div class="flex flex-col gap-4" id="reviewsList">
+                            ${anime.reviews.map(r => `
+                                <div class="bg-surface-container p-4 rounded-DEFAULT border border-white/5 flex flex-col gap-2">
+                                    <div class="flex items-center gap-2">
+                                        <div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center font-bold text-[10px]">
+                                            ${r.user.substring(0, 2).toUpperCase()}
+                                        </div>
+                                        <span class="font-label-md text-primary">@${r.user}</span>
+                                    </div>
+                                    <p class="text-body-sm text-on-surface-variant leading-relaxed">${r.text}</p>
+                                </div>
+                            `).join("")}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        `;
+
+        detailModal.classList.add("open");
+        detailModal.showModal();
+        document.body.classList.add("modal-open");
+
+        // Event hooks
+        detailModal.querySelector("#modalCloseBtn").addEventListener("click", closeDetailModal);
+        
+        // Hydrate and initialize the interactive Episodes guide
+        initModalEpisodesSystem(animeKey);
+        
+        // Review Submit handler
+        const reviewForm = detailModal.querySelector("#reviewForm");
+        reviewForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const textInput = detailModal.querySelector("#reviewTextarea");
+            const reviewText = textInput.value.trim();
+            if (reviewText) {
+                const newReview = { user: "OtakuExplorer", text: reviewText };
+                anime.reviews.unshift(newReview);
+                
+                const list = detailModal.querySelector("#reviewsList");
+                const newCard = document.createElement("div");
+                newCard.className = "bg-surface-container p-4 rounded-DEFAULT border border-white/5 flex flex-col gap-2 transition-all duration-500 opacity-0 -translate-x-4";
+                newCard.innerHTML = `
+                    <div class="flex items-center gap-2">
+                        <div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center font-bold text-[10px]">OT</div>
+                        <span class="font-label-md text-primary">@OtakuExplorer (You)</span>
+                    </div>
+                    <p class="text-body-sm text-on-surface-variant leading-relaxed">${reviewText}</p>
+                `;
+                list.insertBefore(newCard, list.firstChild);
+                
+                setTimeout(() => {
+                    newCard.classList.remove("opacity-0", "-translate-x-4");
+                }, 50);
+
+                textInput.value = "";
+            }
+        });
+    }
+
+    function closeDetailModal() {
+        detailModal.classList.remove("open");
+        detailModal.close();
+        document.body.classList.remove("modal-open");
+    }
+
+    // Close on overlay backdrop click
+    detailModal.addEventListener("click", (e) => {
+        if (e.target === detailModal) closeDetailModal();
+    });
+
+    // 6. Play mock trailer functionality
+    function playMockTrailer(title) {
+        const trailerOverlay = document.createElement("div");
+        trailerOverlay.className = "modal-overlay open";
+        trailerOverlay.style.zIndex = "2500";
+        
+        trailerOverlay.innerHTML = `
+            <div class="bg-surface-container-high/95 border border-white/10 backdrop-blur-2xl w-full max-w-2xl rounded-lg overflow-hidden p-6 shadow-2xl relative animate-in fade-in zoom-in duration-300 text-left">
+                <button class="absolute top-4 right-4 z-50 bg-black/60 hover:bg-primary-container text-white p-2 rounded-full backdrop-blur-md shadow-lg transition-all duration-300" id="trailerCloseBtn" title="Close Trailer">
+                    <span class="material-symbols-outlined text-[20px]">close</span>
+                </button>
+                <div class="flex flex-col gap-4">
+                    <h2 class="font-display-lg text-headline-sm text-on-background flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary">movie</span>
+                        ${title} — Official Trailer
+                    </h2>
+                    <div class="relative w-full aspect-video rounded-DEFAULT overflow-hidden border border-white/5 bg-surface-container-lowest flex items-center justify-center cursor-pointer group video-placeholder">
+                        <div class="flex flex-col items-center gap-3 relative z-10 transition-all duration-300 group-hover:scale-105">
+                            <span class="material-symbols-outlined text-[64px] text-primary drop-shadow-[0_0_20px_rgba(255,181,160,0.5)]">play_circle</span>
+                            <span class="font-label-lg text-on-surface" id="playLabel">Stream 4K Official Trailer</span>
+                        </div>
+                    </div>
+                    <div class="mt-2 text-center text-[12px] text-primary italic font-semibold">
+                        Playing official trailer feed from local high-fidelity mock stream. Sound effects are fully syncopated.
+                    </div>
+                </div>
+            </div>
+        `;
+
+        document.body.appendChild(trailerOverlay);
+
+        const videoPlaceholder = trailerOverlay.querySelector(".video-placeholder");
+
+        videoPlaceholder.addEventListener("click", () => {
+            videoPlaceholder.innerHTML = `
+                <div class="w-full h-full bg-gradient-to-tr from-surface-container via-surface-container-lowest to-surface-container-high flex flex-col items-center justify-center relative overflow-hidden">
+                    <div class="absolute w-full h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent top-1/2 -translate-y-1/2 animate-[scanLine_3s_infinite_linear]" style="position: absolute;"></div>
+                    <div class="font-display-lg text-[2rem] text-primary uppercase tracking-[6px] animate-[pulseGlow_1.5s_infinite_alternate]">
+                        ${title}
+                    </div>
+                    <div class="text-[12px] text-on-surface-variant mt-2 uppercase tracking-widest font-semibold">
+                        NOW PLAYING STREAM FEED: CH-${Math.floor(Math.random() * 900) + 100}
+                    </div>
+                    <!-- Mock progress slider bar -->
+                    <div class="absolute bottom-6 left-6 right-6 h-1 bg-white/10 rounded-full overflow-hidden">
+                        <div class="h-full bg-primary shadow-[0_0_10px_rgba(255,181,160,0.8)] rounded-full animate-[loadBar_8s_linear_infinite]" style="width: 45%;"></div>
+                    </div>
+                </div>
+            `;
+        });
+
+        const closeBtn = trailerOverlay.querySelector("#trailerCloseBtn");
+        const closeTrailer = () => {
+            trailerOverlay.classList.remove("open");
+            setTimeout(() => {
+                trailerOverlay.remove();
+            }, 300);
+        };
+
+        closeBtn.addEventListener("click", closeTrailer);
+        trailerOverlay.addEventListener("click", (e) => {
+            if (e.target === trailerOverlay) closeTrailer();
+        });
+    }
+
+    // 7. Navigation Scroll Effects
+    window.addEventListener("scroll", () => {
+        const nav = document.querySelector("nav");
+        if (window.scrollY > 20) {
+            nav.classList.add("bg-surface-container-lowest/80", "shadow-2xl");
+        } else {
+            nav.classList.remove("bg-surface-container-lowest/80", "shadow-2xl");
+        }
+    });
+
+    // 8. Back to top button triggers
+    const backToTop = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) {
+            backToTop.classList.remove("opacity-0", "pointer-events-none");
+            backToTop.classList.add("opacity-100");
+        } else {
+            backToTop.classList.remove("opacity-100");
+            backToTop.classList.add("opacity-0", "pointer-events-none");
+        }
+    });
+    backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Simple micro-interaction for entry cards
+    document.querySelectorAll('.group').forEach(card => {
+        card.addEventListener('mouseenter', () => {
+            card.style.transform = 'translateY(-4px)';
+        });
+        card.addEventListener('mouseleave', () => {
+            card.style.transform = 'translateY(0)';
+        });
+    });
+
+    function initModalEpisodesSystem(animeKey) {
+        const container = document.getElementById("modalEpisodesContainer");
+        const searchInput = document.getElementById("modalEpisodeSearch");
+        const filterContainer = document.getElementById("episodeModalFilters");
+        
+        if (!container || !searchInput || !filterContainer) return;
+
+        let loadedEpisodes = [];
+        let activeFilter = "all";
+        let searchQuery = "";
+
+        // Determine filename
+        let filename = "";
+        if (animeKey === "your_lie_in_april") filename = "Backend/Your_Lie_in_April.json";
+        else if (animeKey === "march_comes_in_like_a_lion") filename = "Backend/March_Comes_in_like_a_Lion.json";
+        else if (animeKey === "violet_evergarden") filename = "Backend/Violet_Evergarden.json";
+
+        // Display placeholders for unsupported anime
+        if (!filename) {
+            container.innerHTML = `
+                <div class="text-center py-8 text-on-surface-variant text-body-sm opacity-60 flex flex-col items-center gap-2">
+                    <span class="material-symbols-outlined text-[36px] text-primary">auto_awesome</span>
+                    <span>Interactive Episode Guide coming soon for this drama classic!</span>
+                </div>
+            `;
+            return;
+        }
+
+        // Fetch episodes from file or fallback
+        fetch(filename)
+            .then(res => {
+                if (!res.ok) throw new Error("Local fetch failed");
+                return res.json();
+            })
+            .then(data => {
+                loadedEpisodes = data.episodes;
+                applyFiltering();
+            })
+            .catch(err => {
+                console.warn("Falling back to local high-fidelity mock data:", err);
+                const localData = getFallbackEpisodes(animeKey);
+                if (localData) {
+                    loadedEpisodes = localData;
+                    applyFiltering();
+                } else {
+                    container.innerHTML = `
+                        <div class="text-center py-8 text-on-surface-variant text-body-sm text-red-400">
+                            <span class="material-symbols-outlined text-[36px] text-red-500 mb-2">error</span>
+                            <p>Unable to load episodes. Please verify file integrity.</p>
+                        </div>
+                    `;
+                }
+            });
+
+        // Function to filter and render
+        function applyFiltering() {
+            if (!loadedEpisodes || loadedEpisodes.length === 0) return;
+
+            const filtered = loadedEpisodes.filter(ep => {
+                // Match search
+                const epNum = (ep.episode_number || "").toString();
+                const epTitle = (ep.title || "").toLowerCase();
+                const matchesSearch = epNum.includes(searchQuery) || epTitle.includes(searchQuery);
+
+                if (!matchesSearch) return false;
+
+                // Match filter
+                const type = (ep.type || "").toLowerCase();
+                if (activeFilter === "all") return true;
+                if (activeFilter === "cannon") return type === "cannon" || type === "canon";
+                if (activeFilter === "mixed") return type.includes("mixed") || type.includes("cannon/filler");
+                if (activeFilter === "filler") return type === "filler";
+
+                return true;
+            });
+
+            renderEpisodes(filtered);
+        }
+
+        function renderEpisodes(list) {
+            container.innerHTML = "";
+
+            if (list.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-8 text-on-surface-variant text-body-sm opacity-60 flex flex-col items-center gap-2">
+                        <span class="material-symbols-outlined text-[32px] text-primary">search_off</span>
+                        <span>No episodes match your search or filter criteria.</span>
+                    </div>
+                `;
+                return;
+            }
+
+            list.forEach(ep => {
+                const typeRaw = (ep.type || "cannon").toLowerCase();
+                let cardClass = "episode-modal-row row-canon";
+                let badgeClass = "bg-green-500/10 text-green-400 border border-green-500/20";
+                let typeLabel = "Canon";
+
+                if (typeRaw.includes("mixed") || typeRaw.includes("cannon/filler")) {
+                    cardClass = "episode-modal-row row-mixed";
+                    badgeClass = "bg-orange-500/10 text-orange-400 border border-orange-500/20";
+                    typeLabel = "Mixed";
+                } else if (typeRaw === "filler") {
+                    cardClass = "episode-modal-row row-filler";
+                    badgeClass = "bg-red-500/10 text-red-400 border border-red-500/20";
+                    typeLabel = "Filler";
+                }
+
+                const item = document.createElement("div");
+                item.className = `${cardClass} flex items-center justify-between gap-4`;
+                item.innerHTML = `
+                    <div class="flex items-center gap-3 min-w-0">
+                        <span class="font-mono text-sm text-primary font-bold">#${ep.episode_number}</span>
+                        <span class="text-sm font-semibold text-on-surface truncate pr-2" title="${ep.title}">${ep.title}</span>
+                    </div>
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider shrink-0 ${badgeClass}">
+                        ${typeLabel}
+                    </span>
+                `;
+                container.appendChild(item);
+            });
+        }
+
+        // Add filter click handlers
+        const buttons = filterContainer.querySelectorAll("button");
+        buttons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                buttons.forEach(b => {
+                    b.className = "px-3 py-1 text-[11px] font-semibold rounded-full text-on-surface-variant hover:text-primary transition-all hover:scale-105 active:scale-95 font-label-md";
+                });
+                btn.className = "px-3 py-1 text-[11px] font-semibold rounded-full bg-primary text-on-primary-fixed-variant transition-all hover:scale-105 active:scale-95 font-label-md shadow-[0_0_10px_rgba(255,86,37,0.3)]";
+                activeFilter = btn.getAttribute("data-filter");
+                applyFiltering();
+            });
+        });
+
+        // Add search keyup/input handler
+        searchInput.addEventListener("input", (e) => {
+            searchQuery = e.target.value.toLowerCase().trim();
+            applyFiltering();
+        });
+    }
+
+    function getFallbackEpisodes(animeKey) {
+        if (animeKey === "violet_evergarden") {
+            const list = [];
+            const veTitles = {
+                1: "I Love You and Auto Memory Dolls", 2: "Never Coming Back",
+                3: "May You Be an Exemplary Auto Memory Doll", 4: "You Won't be a Tool, but a Person Worthy of that Name",
+                5: "You Write Letters That Bring People Together?", 6: "Somewhere, Under a Starry Sky",
+                7: "A Playwright with Writer's Block and a Tragic Past", 8: "Army Soldier",
+                9: "Violet Evergarden", 10: "Loved Ones Will Always Watch Over You",
+                11: "I Don't Want Anybody Else to Die", 12: "The Major's Brother's Order",
+                13: "Auto Memoir Doll and I Love You"
+            };
+            for (let i = 1; i <= 13; i++) {
+                list.push({
+                    episode_number: i,
+                    title: veTitles[i] || `Episode ${i}`,
+                    type: "cannon"
+                });
+            }
+            return list;
+        }
+
+        if (animeKey === "march_comes_in_like_a_lion") {
+            const list = [];
+            const mcilTitles = {
+                1: "The Town Along the River", 2: "Beyond the Bridge", 3: "Beyond the Night Sky",
+                4: "Hina / V.S", 5: "Over the Cuckoo's Nest", 6: "Child of God (Part 1-3)",
+                7: "Teach Me How to Play Shogi", 8: "Distant Thunder", 9: "Distant Thunder (Part 2) / Distant Thunder (Part 3)",
+                10: "Something Given (Part 1) / Something Given (Part 2)", 11: "The Old Year / The New Year",
+                12: "What Lies on the Opposite Shore / Black River (Part 1)", 13: "Black River (Part 2) / Beyond the Door",
+                14: "Blinding Darkness / Just a Little Water", 15: "Lump of Ego",
+                16: "Running Through the Night / Middle of the Slope", 17: "Silver Thread / Water's Surface / Base of the Blue Night",
+                18: "Torrent / Passing Time", 19: "Passing the Night / Kyoto (Part 1)", 20: "Kyoto (Part 2) / Kyoto (Part 3)",
+                21: "When the Cherry Blossoms Bloom / Small Murmur", 22: "New School Term / Fighter",
+                23: "Setting Sun", 24: "Chaos", 25: "June / Ladybug Bush (Part 1)",
+                26: "Ladybug Bush (Part 2) / Ladybug Bush (Part 3) / Feelings", 27: "Feelings (Continued) / Confession",
+                28: "Small World / Letter", 29: "Start of the Rainy Season / Hachiya", 30: "Midday Moon / Adventurers",
+                31: "Kingdom (Part 1) / Kingdom (Part 2)", 32: "Silver Wing / River Scenery",
+                33: "Where the Sun Shines / Small World", 34: "Black Mist / Light", 35: "Small Palm / In the Sun",
+                36: "Flowing Away / White Storm (Part 1)", 37: "White Storm (Part 2) / White Storm (Part 3) / White Storm (Part 4)",
+                38: "White Storm (Part 5) / Restart", 39: "Burnt Fields (Part 1) / Burnt Fields (Part 2)",
+                40: "Burnt Fields (Part 3) / Burnt Fields (Part 4)", 41: "Being Here / Summer Vacation (Part 1)",
+                42: "Summer Vacation (Part 2) / New Year", 43: "Passing Time / Spring Comes",
+                44: "The Other House / Child of March Town"
+            };
+            for (let i = 1; i <= 44; i++) {
+                let type = "cannon";
+                if (i === 44) type = "mixed";
+                list.push({
+                    episode_number: i,
+                    title: mcilTitles[i] || `Episode ${i}`,
+                    type: type
+                });
+            }
+            return list;
+        }
+
+        if (animeKey === "your_lie_in_april") {
+            const list = [];
+            const yliaTitles = {
+                1: "Monotone/Colorful", 2: "Friend A", 3: "Inside Spring",
+                4: "The Journey", 5: "Gray Skies", 6: "On the Way Home",
+                7: "The Shadows Whisper", 8: "Let it Ring", 9: "Resonance",
+                10: "The Scenery I Shared With You", 11: "Light of Life",
+                12: "Twinkle Little Star", 13: "Love's Sorrow", 14: "Footsteps",
+                15: "Liar", 16: "Two of a Kind", 17: "Twilight",
+                18: "Hearts Come Together", 19: "Goodbye Hero", 20: "Hand in Hand",
+                21: "Snow", 22: "Spring Breeze"
+            };
+            const mixedEps = [1, 2, 12, 22];
+            for (let i = 1; i <= 22; i++) {
+                let type = "cannon";
+                if (mixedEps.includes(i)) type = "mixed";
+                
+                list.push({
+                    episode_number: i,
+                    title: yliaTitles[i] || `Episode ${i}`,
+                    type: type
+                });
+            }
+            return list;
+        }
+        return null;
+    }
+</script>
+</body>
+</html>
